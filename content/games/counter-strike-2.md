@@ -1,0 +1,47 @@
+---
+title: "Counter-Strike 2 Guides"
+description: "A clear start for Counter-Strike 2: how the game works, what the modes are and where to begin. OS and update facts verified against official Valve sources."
+date: 2026-12-18
+draft: false
+games: ["Counter-Strike 2"]
+categories: ["Games"]
+tags: ["CS2", "Beginner"]
+author: "867J"
+cover: /images/screenshots/cs-shot-01.webp
+coverAlt: "Counter-Strike 2 official screenshot showing CT and T side operators"
+imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
+lastVerified: 2026-12-18
+platform: "PC (Windows, Linux)"
+---
+
+# Counter-Strike 2
+
+**Counter-Strike 2 (CS2)** is Valve's free-to-play tactical shooter and the successor to Counter-Strike: Global Offensive. It is the most-played game on Steam by concurrent players. Our coverage here is deliberately narrow: we explain the game to newcomers and show what the modes are. We don't publish win rates, tier lists or player statistics — dedicated stat sites do that far better.
+
+{{< figure src="/images/screenshots/cs-shot-01.webp" alt="Counter-Strike 2 counter-terrorist and terrorist team characters" caption="CS2 is a tactical, round-based shooter built around two opposing sides." >}}
+
+## Fast facts
+
+| | |
+|---|---|
+| Developer / publisher | Valve |
+| Steam release date | 21 August 2012 (the original Counter-Strike date carried on the store page) |
+| Price | Free to play |
+| Platform | Windows and Linux (Steam) |
+| Genre | Tactical shooter |
+| Players | Online multiplayer |
+
+> **On the release date:** Steam lists 21 August 2012 for app 730 because CS2 replaced CS:GO on the same store page. CS2 itself launched later as a free upgrade. We show the store-listed date rather than invent a different one.
+
+## Where to start
+
+- [CS2 for Beginners: Your First Steps](/guides/counter-strike-2/first-steps/) — the basics before your first competitive match.
+- [What Changed From CS:GO to Counter-Strike 2](/guides/counter-strike-2/what-changed-from-csgo/) — dynamic smoke, sub-tick, rebuilt maps, in plain language.
+
+## How we cover this game
+
+CS2 has one of the deepest competitive scenes in gaming, and a huge ecosystem of statistics, ranking and strategy sites. We have no interest in competing with them. What's missing for a new player is a plain explanation of how the game is structured and what to click when you start — that's what these pages are for.
+
+**On player counts:** third-party trackers reported around one million concurrent players on Steam in December 2026, making it the platform's most-played game. That's a third-party figure, not an official Valve number, and it moves daily.
+
+Official details come from Valve's store page and update notes; screenshots are official storefront captures, checked individually.

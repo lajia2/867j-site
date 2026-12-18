@@ -1,0 +1,36 @@
+baseURL = "https://867j.com/"
+title = "867J"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 30
+disableHugoGeneratorInject = true
+
+[pagination]
+  pagerSize = 12
+
+[params]
+  description = "Beginner paths, mechanics explained, mode guides and event schedules for the multiplayer online games people actually play. Verified, not stat sites."
+  author = "867J"
+  brandMark = "867"
+  locale = "en_US"
+  themeColor = "#12304f"
+  ogImage = "/images/og-default.png"
+  gaTrackingID = ""
+  googleSiteVerification = ""
+
+[taxonomies]
+  game = "games"
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+[markup.goldmark.renderer]
+  unsafe = true

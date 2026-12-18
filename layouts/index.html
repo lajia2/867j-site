@@ -1,0 +1,101 @@
+{{ define "main" }}
+<div class="home-page">
+
+  {{/* Hero: multiplayer online games guide site */}}
+  <section class="tool-hero">
+    <span class="kicker">Multiplayer games, made clear</span>
+    <h1>Get into the game faster, understand it better.</h1>
+    <p>Beginner paths, mechanics explained, mode guides and what to play next — across the online games people actually care about. Verified against official sources, not stat sites.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ "/games/" | relURL }}">Browse games</a>
+      <a class="btn" href="{{ "/guides/" | relURL }}">Start learning</a>
+    </div>
+  </section>
+
+  {{/* Start by game */}}
+  {{- $games := sort (where site.RegularPages "Section" "games") "Date" "desc" -}}
+  {{- $allGuides := where site.RegularPages "Section" "guides" -}}
+  <section class="hubs">
+    <div class="block-head">
+      <h2>Start by game</h2>
+      <a class="see-all" href="{{ "/games/" | relURL }}">All games &rarr;</a>
+    </div>
+    <div class="hub-grid">
+      {{ range $games }}
+      {{- $hubCover := "" -}}
+      {{- with .Params.game -}}
+        {{- $slug := lower (replace (replace . ":" "") " " "-") -}}
+        {{- $slug = replace $slug "--" "-" -}}
+        {{- $hubRel := printf "static/images/hubs/%s.webp" $slug -}}
+        {{- if fileExists $hubRel -}}{{- $hubCover = printf "/images/hubs/%s.webp" $slug | relURL -}}{{- end -}}
+      {{- end -}}
+      {{- $gameName := .Params.game -}}
+      {{- $guideCount := 0 -}}
+      {{- if $gameName -}}
+        {{- range where $allGuides "Params.games" "intersect" (slice $gameName) -}}{{- $guideCount = add $guideCount 1 -}}{{- end -}}
+      {{- end -}}
+      <a class="hub" href="{{ .Permalink }}">
+        <div class="hub-media">
+          {{- if $hubCover }}<img src="{{ $hubCover }}" alt="{{ .Title }}" width="1200" height="675" loading="lazy">{{- end -}}
+          <span class="hub-sheen"></span>
+        </div>
+        <div class="hub-body">
+          <h3>{{ .Title }}</h3>
+          <div class="hub-meta">
+            {{- with .Params.genre }}<span class="hub-genre">{{ index . 0 }}</span>{{ end -}}
+            <span class="hub-count">{{ $guideCount }} guide{{ if ne $guideCount 1 }}s{{ end }}</span>
+            {{- with .Params.lastVerified }}<span class="hub-verified">Verified {{ . }}</span>{{ end -}}
+          </div>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  {{/* Which game to play */}}
+  {{- $best := sort (where site.RegularPages "Section" "best") "Date" "desc" -}}
+  {{ if $best }}
+  <section>
+    <div class="block-head">
+      <h2>Which game should you play?</h2>
+      <a class="see-all" href="{{ "/best/" | relURL }}">All comparisons &rarr;</a>
+    </div>
+    <div class="card-grid">
+      {{ range first 6 $best }}{{ partial "card.html" . }}{{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* Recently verified guides */}}
+  {{- $guides := sort (where site.RegularPages "Section" "guides") "Date" "desc" -}}
+  <section>
+    <div class="block-head">
+      <h2>Recently verified guides</h2>
+      <a class="see-all" href="{{ "/guides/" | relURL }}">All guides &rarr;</a>
+    </div>
+    <div class="card-grid">
+      {{ range first 6 $guides }}{{ partial "card.html" . }}{{ end }}
+    </div>
+  </section>
+
+  {{/* Browse by category */}}
+  <section class="widget">
+    <h2 class="widget-title">Browse by category</h2>
+    <ul class="game-list">
+      <li><a href="{{ "/games/" | relURL }}"><span class="game-dot"></span><span class="game-name">Games A&ndash;Z</span></a></li>
+      <li><a href="{{ "/guides/" | relURL }}"><span class="game-dot"></span><span class="game-name">Beginner paths &amp; mechanics</span></a></li>
+      <li><a href="{{ "/best/" | relURL }}"><span class="game-dot"></span><span class="game-name">Comparisons &amp; what to play</span></a></li>
+      <li><a href="{{ "/events/" | relURL }}"><span class="game-dot"></span><span class="game-name">Event guide &amp; schedules</span></a></li>
+      <li><a href="{{ "/resources/verification-log/" | relURL }}"><span class="game-dot"></span><span class="game-name">Verification log</span></a></li>
+    </ul>
+  </section>
+
+  {{/* Editorial policy */}}
+  <section class="widget widget-dark">
+    <h2 class="widget-title">How we cover online games</h2>
+    <p>We explain the things stats sites skip: how to start, what each mode is, how the core systems work, and which game fits you. Every page is checked against official sources and dated. No win-rate tables, no tier lists, no guesswork.</p>
+    <a class="widget-link" href="{{ "/resources/about/" | relURL }}">Editorial policy &rarr;</a>
+  </section>
+
+</div>
+{{ end }}

@@ -152,8 +152,8 @@ def main():
     print("\n-- git commit + push --")
     to_add = [os.path.relpath(p, ROOT) for p in written + update_files]
     run(["git", "add", "--"] + to_add)
-    cp = run(["git", "diff", "--cached", "--quiet"], check=False)
-    if cp.returncode == 0:
+    diff_rc, _ = run(["git", "diff", "--cached", "--quiet"], check=False)
+    if diff_rc == 0:
         print("  nothing staged (all already published); skipping commit/push")
     else:
         msg = "Publish " + today + " batch: " + ", ".join(slugs)

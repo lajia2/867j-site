@@ -43,7 +43,7 @@ You don't need to memorise every combination. Notice which heroes on your roster
 
 ## Day 6–7: get your bearings in the current season
 
-The game runs on seasons with updates that add heroes, events and balance changes. **Season 11.5** began on **11 December 2026** and added Dracula, a new Merry Winter Night event, and rank rewards. Seasons mean the game you play in January won't be identical to today's — so read the official patch notes when a season starts rather than trusting an old guide.
+The game runs on seasons with updates that add heroes, events and balance changes. **Season 11.5** began on **11 December 2026** and added Dracula, a new Merry Winter Night event, and rank rewards. Seasons mean the game you play in January won't be identical to today's — so read the official patch notes when a season starts rather than trusting an old guide. Our [Season 11.5 overview](/guides/marvel-rivals/season-11-5/) collects the confirmed changes and dates in one place.
 
 If you want the wider picture of where the game stands, see the [Marvel Rivals hub](/games/marvel-rivals/).
 
@@ -66,4 +66,4 @@ The roster is large and grows each season. The official hero pages are the relia
 No. The hero pages include lore, but the game teaches you what you need to play.
 
 **Can I play it on PC?**
-Yes — Windows PC via Steam, plus console versions.
+Yes — Windows PC via Steam, plus console versions. You can even team up across platforms; see our [crossplay and cross-progression guide](/guides/marvel-rivals/crossplay-explained/) for how account linking works and what stays separate.

@@ -49,7 +49,7 @@ Some Team-Ups can be enhanced — the Adam Warlock page lists both a base and an
 
 You won't find "best Team-Up" rankings or damage numbers here. The developer does not publish a complete numeric breakdown of every Team-Up, and community tier lists change constantly. If a specific number matters to you, the official hero page and the latest patch notes are the reliable sources.
 
-For the wider picture, start with the [Marvel Rivals hub](/games/marvel-rivals/) or the [first-week guide](/guides/marvel-rivals/getting-started/).
+Season 11.5 also added Dracula's two Team-Ups — Vampiric Verses with Doctor Strange and Feast of Fangs with Wolverine; see the [Dracula abilities guide](/guides/marvel-rivals/dracula-abilities/) for those. For the wider picture, start with the [Marvel Rivals hub](/games/marvel-rivals/) or the [first-week guide](/guides/marvel-rivals/getting-started/).
 
 ## FAQ
 

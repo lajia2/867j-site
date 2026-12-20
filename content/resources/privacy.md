@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-description: "How this site handles analytics and visitor data."
+description: "How this site handles analytics and visitor data on 867j.com, what Google Analytics records and the choices visitors have. Covers only this site and its game guides."
 date: 2026-12-18
 draft: false
 categories: ["Resources"]

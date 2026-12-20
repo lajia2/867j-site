@@ -26,7 +26,7 @@ You don't need to memorise objectives on day one. Just know that the round has a
 
 ## Step 2: start in the right mode
 
-Don't begin in the most competitive queue if you can avoid it. CS2 includes several ways to play; look for the options that let you learn the maps and the flow of a round with less pressure, and spend your first sessions there. The exact mode names and options can change with updates, so check what's currently listed in the game client.
+Don't begin in the most competitive queue if you can avoid it. CS2 includes several ways to play; look for the options that let you learn the maps and the flow of a round with less pressure, and spend your first sessions there. The exact mode names and options can change with updates, so check what's currently listed in the game client. When you're ready for the main competitive queue, our [CS2 Premier mode guide](/guides/counter-strike-2/premier-mode-explained/) explains how CS Rating, placements and the map veto work.
 
 ## Step 3: use the practice tools
 
@@ -35,7 +35,7 @@ CS2 ships with training and practice options. Use them to get comfortable with:
 - **The map layout** — where the main areas are, so you're not lost in a match.
 - **Your weapon** — learning a few guns is better than sampling all of them.
 
-The game's own practice and deathmatch-style options are the intended place for this. Third-party aim trainers exist, but they're optional — the in-game tools are enough to start.
+The game's own practice and deathmatch-style options are the intended place for this. Third-party aim trainers exist, but they're optional — the in-game tools are enough to start. While you're setting up, our guide on [how to import a CS2 crosshair code](/guides/counter-strike-2/crosshair-codes/) explains the current Share or Import menu, which changed in the September 2026 update.
 
 ## Step 4: learn the economy, loosely
 
@@ -52,7 +52,7 @@ For the wider picture, see the [Counter-Strike 2 hub](/games/counter-strike-2/).
 ## FAQ
 
 **Is CS2 free?**
-Yes. It's a free-to-play replacement for CS:GO on Steam.
+Yes. It's a free-to-play replacement for CS:GO on Steam. Free accounts can play every mode except Premier; our [Prime Status guide](/guides/counter-strike-2/prime-status-worth-it/) explains exactly what the paid upgrade adds.
 
 **Can I play on Linux?**
 Yes — Steam lists Windows and Linux support for app 730. Mac is not listed.

@@ -38,6 +38,7 @@ We're covering Deadlock because there's real search demand around how to get in 
 
 - [How to Get a Deadlock Invite](/guides/deadlock/getting-an-invite/) — what the official access rule is, and how to avoid scams.
 - [Deadlock Basics: What We Actually Know](/guides/deadlock/what-we-know/) — the confirmed facts, and what Valve hasn't said.
+- [Deadlock Holiday Event 2026](/guides/deadlock/holiday-event-2026/) — dates, the three gifts, the 25 December opening and the naughty-list rule.
 
 ## How we cover this game
 

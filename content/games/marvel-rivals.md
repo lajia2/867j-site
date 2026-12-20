@@ -38,6 +38,12 @@ This hub is our starting point. We cover the things stat sites skip: how to begi
 
 - [How to Get Started in Marvel Rivals](/guides/marvel-rivals/getting-started/) — a first-week path from the tutorial to your first Team-Up.
 - [Marvel Rivals Team-Up Abilities Explained](/guides/marvel-rivals/team-up-abilities/) — what Team-Ups are, how they trigger, and named examples from official notes.
+- [Marvel Rivals Season 11.5: Everything That Changed](/guides/marvel-rivals/season-11-5/) — confirmed changes and dates for the current season.
+- [Marvel Rivals Ranks in Order](/guides/marvel-rivals/ranks-explained/) — the nine ranks, placements, hero bans and the level 15 unlock.
+- [Marvel Rivals Dracula: Abilities and Thralls](/guides/marvel-rivals/dracula-abilities/) — the Season 11.5 Vanguard's kit, blood crystals and Team-Ups.
+- [Battle Pass Explained](/guides/marvel-rivals/battle-pass-explained/) — free track, Luxury pass and the no-expiry rule.
+- [Crossplay and Cross-Progression](/guides/marvel-rivals/crossplay-explained/) — what carries between platforms and what does not.
+- [Marvel Rivals vs Overwatch 2](/guides/marvel-rivals/marvel-rivals-vs-overwatch-2/) — which hero shooter fits the way you play.
 
 ## How we cover this game
 

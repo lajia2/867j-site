@@ -37,6 +37,11 @@ platform: "PC (Windows, Linux)"
 
 - [CS2 for Beginners: Your First Steps](/guides/counter-strike-2/first-steps/) — the basics before your first competitive match.
 - [What Changed From CS:GO to Counter-Strike 2](/guides/counter-strike-2/what-changed-from-csgo/) — dynamic smoke, sub-tick, rebuilt maps, in plain language.
+- [CS2 Premier Mode Explained](/guides/counter-strike-2/premier-mode-explained/) — CS Rating, ten-win placements and the map veto.
+- [Is CS2 Prime Status Worth It?](/guides/counter-strike-2/prime-status-worth-it/) — what Prime unlocks and what free accounts can still do.
+- [How to Import a CS2 Crosshair Code](/guides/counter-strike-2/crosshair-codes/) — the current Share or Import route after the 2026 update.
+- [CS2 Crosshair Code Not Working?](/guides/counter-strike-2/crosshair-code-not-working/) — fix invalid and old-format codes.
+- [Create a CS2 Crosshair Code](/guides/counter-strike-2/create-crosshair-code/) — pixel values, the Dot Only style and sharing.
 
 ## How we cover this game
 

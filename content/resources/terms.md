@@ -1,6 +1,6 @@
 ---
 title: "Terms of Use"
-description: "Terms governing the use of this site's game guides and screenshots."
+description: "Terms governing use of this site's game guides, screenshots and other content on 867j.com, including attribution, acceptable use and the limits of fact verification."
 date: 2026-12-18
 draft: false
 categories: ["Resources"]

@@ -52,6 +52,7 @@ This site's rule: if Valve hasn't stated it, we either label it as a player obse
 
 - Want to get in? Read [How to Get a Deadlock Invite](/guides/deadlock/getting-an-invite/) for the official rule and scam warnings.
 - Want the full site context? See the [Deadlock hub](/games/deadlock/).
+- Interested in the current winter event? Read the [Deadlock Holiday Event 2026 guide](/guides/deadlock/holiday-event-2026/) for dates and rewards.
 - Looking for a game you can actually play today? Browse [all games](/games/).
 
 ## FAQ

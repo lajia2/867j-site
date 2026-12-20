@@ -21,4 +21,8 @@ This section is for the questions people actually search about esports events: *
 
 Schedules change. A page here will always state its source and the date it was last checked. If an organiser hasn't published a time, we say so rather than guessing.
 
-No event pages are published yet. Check back after a tournament's official schedule is available.
+## Published event guides
+
+- [Deadlock Holiday Event 2026: Dates, Rewards, Naughty List](/guides/deadlock/holiday-event-2026/) — the winter event running 10 December 2026 to 12 January 2027, with gifts opening on 25 December.
+
+More event pages will be added only when there is an official or otherwise reliable source to verify and date.

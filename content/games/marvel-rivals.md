@@ -44,6 +44,9 @@ This hub is our starting point. We cover the things stat sites skip: how to begi
 - [Battle Pass Explained](/guides/marvel-rivals/battle-pass-explained/) — free track, Luxury pass and the no-expiry rule.
 - [Crossplay and Cross-Progression](/guides/marvel-rivals/crossplay-explained/) — what carries between platforms and what does not.
 - [Marvel Rivals vs Overwatch 2](/guides/marvel-rivals/marvel-rivals-vs-overwatch-2/) — which hero shooter fits the way you play.
+- [Marvel Rivals System Requirements](/guides/marvel-rivals/system-requirements/) — official minimum and recommended PC specs.
+- [Marvel Rivals Bundle Codes](/guides/marvel-rivals/bundle-codes/) — how to redeem a code and why codes stop working.
+- [Marvel Rivals on Steam Deck](/guides/marvel-rivals/steam-deck-guide/) — the Playable rating and what it covers.
 
 ## How we cover this game
 

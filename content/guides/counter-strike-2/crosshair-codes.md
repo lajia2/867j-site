@@ -51,7 +51,7 @@ The crosshair updates immediately. You do not need a config file or a restart fo
 
 ## A note on the console command
 
-Some third-party guides say you can paste a code into the console with `apply_crosshair_code`. Whether that command still works after the 2026 rebuild is not something we can confirm from the official notes, so we do not rely on it here. The **Share or Import** box in the settings tab is the documented, verifiable route.
+Some third-party guides say you can paste a code into the console with `apply_crosshair_code`. Whether that command still works after the 2026 rebuild is not something we can confirm from the official notes, so we do not rely on it here. The **Share or Import** box in the settings tab is the documented, verifiable route. If you want to open the console yourself and see which commands exist, our [CS2 Console Commands](/guides/counter-strike-2/console-commands/) guide covers enabling it and the safe practice commands.
 
 ## Why the same code can look different
 

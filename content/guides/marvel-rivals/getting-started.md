@@ -45,7 +45,7 @@ You don't need to memorise every combination. Notice which heroes on your roster
 
 The game runs on seasons with updates that add heroes, events and balance changes. **Season 11.5** began on **11 December 2026** and added Dracula, a new Merry Winter Night event, and rank rewards. Seasons mean the game you play in January won't be identical to today's — so read the official patch notes when a season starts rather than trusting an old guide. Our [Season 11.5 overview](/guides/marvel-rivals/season-11-5/) collects the confirmed changes and dates in one place.
 
-If you want the wider picture of where the game stands, see the [Marvel Rivals hub](/games/marvel-rivals/).
+If you want the wider picture of where the game stands, see the [Marvel Rivals hub](/games/marvel-rivals/). Before you install, it is worth checking your machine against the [Marvel Rivals System Requirements](/guides/marvel-rivals/system-requirements/) — the official minimum and recommended specs are published on the Steam page.
 
 ## A few habits that help
 

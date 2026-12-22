@@ -42,6 +42,12 @@ platform: "PC (Windows, Linux)"
 - [How to Import a CS2 Crosshair Code](/guides/counter-strike-2/crosshair-codes/) — the current Share or Import route after the 2026 update.
 - [CS2 Crosshair Code Not Working?](/guides/counter-strike-2/crosshair-code-not-working/) — fix invalid and old-format codes.
 - [Create a CS2 Crosshair Code](/guides/counter-strike-2/create-crosshair-code/) — pixel values, the Dot Only style and sharing.
+- [CS2 System Requirements](/guides/counter-strike-2/system-requirements/) — the Steam minimum spec and Valve's developer-wiki recommended tier, side by side.
+- [The CS2 Active Duty Map Pool](/guides/counter-strike-2/active-duty-map-pool/) — the seven current maps, the rotation history and the September 2026 pick change.
+- [CS2 Competitive Ranks](/guides/counter-strike-2/competitive-ranks/) — per-map skill groups and how they differ from CS Rating and profile rank.
+- [CS2 Rush Mode Explained](/guides/counter-strike-2/rush-mode/) — Valve's 3v3 mode, the random arenas, tower control and how to win.
+- [CS2 on Steam Deck](/guides/counter-strike-2/steam-deck/) — Valve's Playable rating, the four official notes and what to expect.
+- [CS2 Console Commands](/guides/counter-strike-2/console-commands/) — how to enable the console and which practice commands are safe to use.
 
 ## How we cover this game
 

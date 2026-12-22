@@ -62,7 +62,7 @@ If all five checks pass and the item is still missing, use the official support 
 
 ## Cosmetics only
 
-Both campaigns award appearances — costumes, sprays, nameplates and emotes. None of them change match statistics or hero strength. For the event that the Thor tie-in belongs to, see [Avengers: Doomsday Mode](/guides/marvel-rivals/avengers-doomsday-mode/); for the other limited-time mode in the same patch, see [Jeff's Winter Splash Festival](/guides/marvel-rivals/jeff-winter-splash-festival/). The [Season 11.5 overview](/guides/marvel-rivals/season-11-5/) lists all of the season's events.
+Both campaigns award appearances — costumes, sprays, nameplates and emotes. None of them change match statistics or hero strength. Drops are claimed on Twitch, not via a code; if you came looking for a code to type in, see [Marvel Rivals Bundle Codes](/guides/marvel-rivals/bundle-codes/) for how those differ. For the event that the Thor tie-in belongs to, see [Avengers: Doomsday Mode](/guides/marvel-rivals/avengers-doomsday-mode/); for the other limited-time mode in the same patch, see [Jeff's Winter Splash Festival](/guides/marvel-rivals/jeff-winter-splash-festival/). The [Season 11.5 overview](/guides/marvel-rivals/season-11-5/) lists all of the season's events.
 
 ## FAQ
 

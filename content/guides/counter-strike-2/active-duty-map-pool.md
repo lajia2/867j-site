@@ -66,7 +66,7 @@ It does not say Premier or Active Duty, and the seven-map list above is unchange
 
 "Active Duty" is the competitive pool used by Premier and professional play. Other queues draw from wider groups: Competitive and Casual can offer maps outside the seven, and limited-time events add their own map groups. If you only play Premier, memorise the seven. If you play everything, expect to see more.
 
-For the rules around rating and placements, continue to [CS2 Premier Mode Explained](/guides/counter-strike-2/premier-mode-explained/). For the separate per-map Competitive ladder, see [CS2 Competitive Ranks](/guides/counter-strike-2/competitive-ranks/). The [Counter-Strike 2 hub](/games/counter-strike-2/) collects the rest.
+For the rules around rating and placements, continue to [CS2 Premier Mode Explained](/guides/counter-strike-2/premier-mode-explained/). For the separate per-map Competitive ladder, see [CS2 Competitive Ranks](/guides/counter-strike-2/competitive-ranks/). The September 2026 "Rush Hour" update that changed the pick process also added a separate 3v3 mode — see [CS2 Rush Mode Explained](/guides/counter-strike-2/rush-mode/) for how that works. The [Counter-Strike 2 hub](/games/counter-strike-2/) collects the rest.
 
 ## FAQ
 

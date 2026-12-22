@@ -71,7 +71,7 @@ Counter-Strike 2 is Windows and Linux only. According to the wiki, Valve develop
 4. Check RAM: 8 GB is the floor, 16 GB matches the wiki's recommended tier.
 5. If you are already near the floor, expect shader-cache stutter on first launch.
 
-For the wider game, start with [CS2 for Beginners](/guides/counter-strike-2/first-steps/) and the [Counter-Strike 2 hub](/games/counter-strike-2/). If you are comparing queues rather than hardware, read [CS2 Competitive Ranks](/guides/counter-strike-2/competitive-ranks/) next.
+For the wider game, start with [CS2 for Beginners](/guides/counter-strike-2/first-steps/) and the [Counter-Strike 2 hub](/games/counter-strike-2/). If you are comparing queues rather than hardware, read [CS2 Competitive Ranks](/guides/counter-strike-2/competitive-ranks/) next. If you plan to play on Valve's handheld rather than a desktop, see [CS2 on Steam Deck](/guides/counter-strike-2/steam-deck/) for the Deck-specific rating and settings.
 
 ## FAQ
 

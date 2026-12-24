@@ -1,4 +1,7 @@
 {{ define "main" }}
+{{- $isEditorial := or (eq .Section "guides") (eq .Section "events") -}}
+{{- $byline := .Params.author | default "867J Editorial Team" -}}
+{{- if eq $byline .Site.Title -}}{{- $byline = "867J Editorial Team" -}}{{- end -}}
 {{ partial "breadcrumbs.html" . }}
 <article class="article">
   <header class="article-head">
@@ -7,7 +10,7 @@
     <h1>{{ with .Params.h1 }}{{ . }}{{ else }}{{ .Title }}{{ end }}</h1>
     <div class="article-meta">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-      {{ with .Params.author }}<span>by {{ . }}</span>{{ end }}
+      {{- if $isEditorial }}<span>by {{ $byline }}</span>{{ end }}
       {{ with .Params.updated }}<span>Updated {{ . }}</span>{{ end }}
     </div>
     {{- if or .Params.lastVerified .Params.platform .Params.version -}}
@@ -25,6 +28,16 @@
   <div class="article-content">
     {{ .Content }}
   </div>
+
+  {{- if $isEditorial }}
+  <aside class="article-author-box" aria-label="About the author">
+    <span class="author-mark" aria-hidden="true">867</span>
+    <div class="author-body">
+      <strong>{{ $byline }}</strong>
+      <p>Independent guide team covering multiplayer online games. Mechanics, modes and season details are checked against official patch notes and dated on every page. <a href="{{ "/resources/editorial-policy/" | relURL }}">How we verify guides</a> &middot; <a href="{{ "/resources/contact/" | relURL }}">Report a correction</a></p>
+    </div>
+  </aside>
+  {{- end }}
 
   {{ with .Params.tags }}
   <div class="article-tags">

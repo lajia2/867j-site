@@ -7,16 +7,16 @@ games: ["Honkai: Star Rail"]
 categories: ["Guides"]
 tags: ["Honkai Star Rail", "Redeem Codes", "Version 4.8"]
 author: "867J"
-cover: /images/screenshots/hsr-shot-02.webp
-coverAlt: "Honkai Star Rail Version 4.8 Traveler from the Film Reel key art with Ellen and Astra Yao, official HoYoverse artwork"
-imageCredit: "Key art via HoYoverse official site (Honkai: Star Rail, HoYoverse)"
+cover: /images/screenshots/hsr-shot-04.webp
+coverAlt: "Honkai Star Rail 4.8 official character artwork of Astra Yao, the free Quantum Harmony 5-star from the Zenless Zone Zero crossover"
+imageCredit: "Character artwork via HoYoverse official site (Honkai: Star Rail, HoYoverse); composited on 867J background"
 lastVerified: 2026-12-24
 platform: "PC, iOS, Android, Epic Games Store, PS5"
 ---
 
 If you searched for **Honkai Star Rail 4.8 redeem codes** after the 23 December 2026 update, the important fact is that the Version 4.8 preview livestream codes **expired before the version launched**. HoYoverse's official 4.8 preview recap lists three codes worth 300 Stellar Jade in total, with an expiry of **14 December 2026 at 00:00:00**. They are no longer valid on 24 December. This page records the official set with its deadline, explains why "active 4.8 code" lists are misleading, and shows where legitimate codes are published and how to redeem them.
 
-{{< figure src="/images/screenshots/hsr-shot-02.webp" alt="Honkai Star Rail Version 4.8 Traveler from the Film Reel key art showing Ellen and Astra Yao, official HoYoverse artwork" caption="Version 4.8 ('Traveler from the Film Reel') went live on 23 December 2026; its preview livestream codes expired on 14 December." >}}
+{{< figure src="/images/screenshots/hsr-shot-04.webp" alt="Honkai Star Rail 4.8 official character artwork of Astra Yao, the free Quantum Harmony 5-star from the Zenless Zone Zero crossover" caption="Version 4.8's free reward is Astra Yao, claimed by logging in during the version — not through a redeem code." >}}
 
 ## The official 4.8 preview codes (expired)
 
@@ -42,7 +42,7 @@ Nothing in the official 4.8 launch material we checked on 24 December 2026 publi
 
 If a new official code is issued later in the version, it will appear in HoYoverse's own announcements and in-game notices — not as a "secret code" only found on a third-party site.
 
-{{< figure src="/images/screenshots/hsr-shot-01.webp" alt="Honkai Star Rail 4.8 crossover key art showing Astra Yao, Ellen and Sharkboo, official HoYoverse artwork" caption="Version 4.8's headline giveaway is a login grant, not a redeem code." >}}
+{{< figure src="/images/screenshots/hsr-shot-02.webp" alt="Honkai Star Rail Version 4.8 Traveler from the Film Reel key art showing Ellen and Astra Yao, official HoYoverse artwork" caption="Version 4.8 ('Traveler from the Film Reel') went live on 23 December 2026; its preview livestream codes expired on 14 December." >}}
 
 ## How redemption actually works
 

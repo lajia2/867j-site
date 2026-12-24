@@ -7,16 +7,16 @@ games: ["Honkai: Star Rail"]
 categories: ["Guides"]
 tags: ["Honkai Star Rail", "Banners", "Warps"]
 author: "867J"
-cover: /images/screenshots/hsr-shot-02.webp
-coverAlt: "Honkai Star Rail Version 4.8 Traveler from the Film Reel key art with Ellen and Astra Yao, official HoYoverse artwork"
-imageCredit: "Key art via HoYoverse official site (Honkai: Star Rail, HoYoverse)"
+cover: /images/screenshots/hsr-shot-03.webp
+coverAlt: "Honkai Star Rail 4.8 official character artwork of Ellen Joe from the Zenless Zone Zero crossover, limited 5-star on the Version 4.8 Event Warp"
+imageCredit: "Character artwork via HoYoverse official site (Honkai: Star Rail, HoYoverse); composited on 867J background"
 lastVerified: 2026-12-24
 platform: "PC, iOS, Android, Epic Games Store, PS5"
 ---
 
 The **Honkai Star Rail 4.8 banners** opened with the Version 4.8 update on **23 December 2026** and run until **1 February 2027, 03:59 (UTC+8)**. Ellen and Astra Yao, the two Zenless Zone Zero collaboration characters, are the headline limited 5-stars and stay available across both phases. One rerun rotates in each phase: **Robin • Summeretto** in Phase 1 and **Aventurine • Waveflair** in Phase 2, starting **13 January 2027**. This guide lays out the Warp schedule, the matching Light Cones, and the one decision that catches people out: Astra Yao is also free.
 
-{{< figure src="/images/screenshots/hsr-shot-02.webp" alt="Honkai Star Rail Version 4.8 Traveler from the Film Reel key art showing Ellen and Astra Yao, official HoYoverse artwork" caption="Ellen and Astra Yao headline Version 4.8's Event Warps; Astra Yao is also obtainable free by logging in." >}}
+{{< figure src="/images/screenshots/hsr-shot-03.webp" alt="Honkai Star Rail 4.8 official character artwork of Ellen Joe from the Zenless Zone Zero crossover, limited 5-star on the Version 4.8 Event Warp" caption="Ellen, the limited 5-star from the Zenless Zone Zero crossover, headlines the Version 4.8 Event Warp and stays available across both phases." >}}
 
 ## Version 4.8 Warp schedule at a glance
 

@@ -1,6 +1,6 @@
 ---
 title: "Editorial Policy & Sourcing Rules"
-description: "How 867J explains multiplayer online games: official patch notes first, dated season details, labelled community data and correction rules."
+description: "How 867J explains games across genres: official sources first, dated version details, labelled community data and correction rules."
 date: 2026-12-24
 draft: false
 categories: ["Resources"]
@@ -8,17 +8,17 @@ categories: ["Resources"]
 
 **Last updated:** December 24, 2026
 
-867J explains multiplayer online games — how they work, how to start, and what changed this season — without pretending to be a stats site. This page covers who writes our guides, which sources we rely on, and how we correct mistakes.
+867J explains games across genres — how they work, how to start, and what changed in the latest update or event — without presenting guesses as official fact. This page covers who writes our guides, which sources we rely on, and how we correct mistakes.
 
 ## Who Writes Our Guides
 
-Guides, event notes and explainers are published under the **867J Editorial Team** byline. We are players of online games who write from official patch notes, developer posts, in-client text and verified community references. We are not sponsored by any developer, publisher or esports organisation.
+Guides, event notes and explainers are published under the **867J Editorial Team** byline. We are players across genres who write from official patch notes, developer posts, in-client text and verified community references. We are not sponsored by any developer, publisher or esports organisation.
 
 We do not publish auto-generated pages, scraped stats, or paraphrased copies of other guides. Every page is edited for accuracy before publication.
 
 ## What We Cover — and What We Don't
 
-Our guides focus on beginner paths, core mechanics, mode rules, event formats and access requirements. We deliberately do not publish win rates, pick rates, tier lists, player lookups or ranking tables; specialist stats sites already do that well. Where a guide mentions community sentiment about balance, it is clearly framed as opinion or community discussion, not data.
+Our guides focus on beginner paths, core mechanics, mode rules, event formats, release windows and access requirements. We do not present win rates, pick rates, tier lists or ranking tables as official fact; where a guide draws on community rankings, it names the source, date and version scope. Community sentiment about balance is clearly framed as opinion, not data.
 
 ## Sources We Rely On
 
@@ -30,12 +30,12 @@ If a season has just started and details are still being confirmed, the guide sa
 
 ## Version, Season and Date Rules
 
-Online games change with every patch and season. Every guide shows a **Verified** date, and where relevant the season or patch it was checked against. When a new season or update changes the answer, we revise the page and log the check in the [Verification Log](/resources/verification-log/).
+Games change with every patch, season and release window. Every guide shows a **Verified** date, and where relevant the version, season or patch it was checked against. When a new update changes the answer, we revise the page and log the check in the [Verification Log](/resources/verification-log/).
 
 ## What We Do Not Publish
 
 - Invented patch details, drop rates, event dates or code estimates
-- Stats, win rates or tier lists presented as authoritative
+- Unlabelled win rates, drop rates or tier lists presented as official fact
 - Third-party cheats, exploit walkthroughs for competitive modes, or account-selling links
 - Pages built only around a search phrase with no real explanation
 

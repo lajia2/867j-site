@@ -9,7 +9,7 @@ disableHugoGeneratorInject = true
   pagerSize = 12
 
 [params]
-  description = "Beginner paths, mechanics explained, mode guides and event schedules for the multiplayer online games people actually play. Verified, not stat sites."
+  description = "Beginner paths, mechanics explained, mode guides and event schedules for the games people actually play. Verified against official sources."
   author = "867J"
   brandMark = "867"
   locale = "en_US"

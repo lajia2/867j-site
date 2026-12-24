@@ -1,6 +1,6 @@
 ---
 title: "About 867J"
-description: "How 867J covers multiplayer online games: clear beginner paths and mechanics explainers, verified against official sources, without stat tables."
+description: "How 867J covers games across genres: clear beginner paths, mechanics explainers and event guides, verified against official sources with dated claims."
 date: 2026-12-18
 updated: 2026-12-24
 lastmod: 2026-12-24
@@ -11,11 +11,11 @@ author: "867J"
 
 # About 867J
 
-867J explains **multiplayer online games** to the people who want to understand them, not just watch a leaderboard. We cover beginner paths, core mechanics, modes and event formats — across the games players actually care about, on any platform.
+867J explains **games across genres** to the people who want to understand them, not just watch a leaderboard. We cover beginner paths, core mechanics, modes, events and release windows — across the games players actually care about, on any platform.
 
 ## What we are not
 
-We are not a statistics site. You won't find win rates, pick rates, tier lists, build rankings or player lookups here. Sites like OP.GG, Liquipedia, HLTV and Dotabuff do that extremely well. Our job is to explain the things those sites assume you already know.
+We are not a stats-first site. We do not present win rates, pick rates, tier lists or build rankings as official fact; specialist sites like OP.GG, Liquipedia and Dotabuff track those in depth. Where we discuss community rankings, we label the source and date. Our job is to explain the things those sites assume you already know.
 
 ## Our rules
 
@@ -26,11 +26,11 @@ We are not a statistics site. You won't find win rates, pick rates, tier lists, 
 
 ## Scope
 
-We started with Marvel Rivals, Counter-Strike 2 and Deadlock as a small test batch, and have since added event-window coverage such as Honkai: Star Rail updates. Coverage expands based on what readers actually find useful — and which games have enough official material to write accurately.
+We started with Marvel Rivals, Counter-Strike 2 and Deadlock as a small test batch, and have since expanded into event-window coverage such as Honkai: Star Rail updates and other new releases across genres. Coverage expands based on what readers actually find useful — and which games have enough official material to write accurately.
 
 ## Who we are
 
-Articles are published under the **867J Editorial Team** byline. We are players of online games who write from official patch notes, developer posts, in-client text and cross-checked community references. We are not affiliated with any developer, publisher or esports organisation.
+Articles are published under the **867J Editorial Team** byline. We are players across genres who write from official patch notes, developer posts, in-client text and cross-checked community references. We are not affiliated with any developer, publisher or esports organisation.
 
 ## How we work
 

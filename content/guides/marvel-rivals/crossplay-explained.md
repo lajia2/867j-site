@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-06.webp
 coverAlt: "Marvel Rivals combat scene with multiple heroes, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows)"
 ---
 
@@ -70,6 +71,6 @@ In-game: Settings → Other → Account → Account Binding. It is not done thro
 No. Unlinking starts a 180-day cooldown on that platform.
 
 **Can PC and console players queue ranked together?**
-No. Crossplay applies to casual modes; competitive keeps PC and console separate.
+No. Crossplay applies to casual modes; competitive keeps PC and console separate. If you use a gamepad on PC, see [Marvel Rivals Controller Settings](/guides/marvel-rivals/controller-settings/) for official support and input rules.
 
 *Sources: NetEase's official cross-progression Q&A and Season 5 patch notes (12 November 2025), plus the Marvel Rivals Steam storefront feature list. Verified 18 December 2026; confirm platform list and rules in the current client.*

@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-01.webp
 coverAlt: "Dracula character art from Marvel Rivals Season 11.5, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows)"
 ---
 
@@ -47,6 +48,8 @@ This hub is our starting point. We cover the things stat sites skip: how to begi
 - [Marvel Rivals System Requirements](/guides/marvel-rivals/system-requirements/) — official minimum and recommended PC specs.
 - [Marvel Rivals Bundle Codes](/guides/marvel-rivals/bundle-codes/) — how to redeem a code and why codes stop working.
 - [Marvel Rivals on Steam Deck](/guides/marvel-rivals/steam-deck-guide/) — the Playable rating and what it covers.
+- [Marvel Rivals Controller Settings on PC](/guides/marvel-rivals/controller-settings/) — official controller support, save/share configs and ranked input rules.
+- [Merry Winter Night: Free Gorr Skin](/guides/marvel-rivals/merry-winter-night/) — Season 11.5 winter event dates, tasks and reward separation.
 
 ## How we cover this game
 

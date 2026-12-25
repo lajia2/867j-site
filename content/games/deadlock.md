@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-00.webp
 coverAlt: "Deadlock official screenshot showing a character in a dark interior, Valve"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows)"
 ---
 
@@ -39,6 +40,7 @@ We're covering Deadlock because there's real search demand around how to get in 
 - [How to Get a Deadlock Invite](/guides/deadlock/getting-an-invite/) — what the official access rule is, and how to avoid scams.
 - [Deadlock Basics: What We Actually Know](/guides/deadlock/what-we-know/) — the confirmed facts, and what Valve hasn't said.
 - [Deadlock Holiday Event 2026](/guides/deadlock/holiday-event-2026/) — dates, the three gifts, the 25 December opening and the naughty-list rule.
+- [Deadlock System Requirements](/guides/deadlock/system-requirements/) — Valve's TBD spec sheet, Windows-only platform status and the 64-bit rule.
 
 ## How we cover this game
 

@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-10.webp
 coverAlt: "Marvel Rivals in-match scene with Reality Stone visual effect, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows)"
 ---
 
@@ -23,7 +24,7 @@ Marvel Rivals Season 11.5 is a mid-season update that began on **11 December 202
 The official 20261211 update introduced:
 
 - **Dracula**, a new Vanguard hero, plus three new story entries. He is covered in full on our [Dracula abilities page](/guides/marvel-rivals/dracula-abilities/).
-- **Merry Winter Night**, running from 11 December 2026 to 28 January 2027 (UTC). Its missions award a free Gorr Holiday Horror costume; two other outfits are paid event rewards. Event dates are in UTC — convert to your local time zone.
+- **Merry Winter Night**, running from 11 December 2026 to 28 January 2027 (UTC). Its missions award a free Gorr Holiday Horror costume; two other outfits are paid event rewards. Event dates are in UTC — convert to your local time zone. See the [Merry Winter Night guide](/guides/marvel-rivals/merry-winter-night/) for tasks and reward separation.
 - **Ranked rewards** for the season, including a gold-tier Dracula cosmetic. The exact reward names are in the official patch notes and in-game ranked page.
 - **Twitch Drops**, from 11 December 2026 at 12:00 UTC to 8 January 2027 at 09:00 UTC, featuring a Moon Knight "Will of Galacta" drop with four watch-time tiers. Connect your accounts on the official site; see the [Twitch Drops guide](/guides/marvel-rivals/twitch-drops/) for both campaigns.
 - A **small-scale test** of a controller smart-presence chat feature.

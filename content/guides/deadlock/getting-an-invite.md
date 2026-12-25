@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-01.webp
 coverAlt: "Deadlock character selection roster, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows)"
 ---
 
@@ -63,4 +64,4 @@ No official purchase option is listed on the Steam page. Any site selling "offic
 Valve lists the release date as "To be announced." No public date has been given.
 
 **Which platforms is it on?**
-Windows PC via Steam. The store page lists no Mac or Linux version.
+Windows PC via Steam. The store page lists no Mac or Linux version. For the full official spec status, see [Deadlock System Requirements](/guides/deadlock/system-requirements/).

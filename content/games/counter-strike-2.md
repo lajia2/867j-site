@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-01.webp
 coverAlt: "Counter-Strike 2 official screenshot showing CT and T side operators"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows, Linux)"
 ---
 
@@ -48,6 +49,7 @@ platform: "PC (Windows, Linux)"
 - [CS2 Rush Mode Explained](/guides/counter-strike-2/rush-mode/) — Valve's 3v3 mode, the random arenas, tower control and how to win.
 - [CS2 on Steam Deck](/guides/counter-strike-2/steam-deck/) — Valve's Playable rating, the four official notes and what to expect.
 - [CS2 Console Commands](/guides/counter-strike-2/console-commands/) — how to enable the console and which practice commands are safe to use.
+- [CS2 Tick Rate Explained](/guides/counter-strike-2/tick-rate-explained/) — Valve's official sub-tick statement and what 64 vs 128 tick no longer means.
 
 ## How we cover this game
 

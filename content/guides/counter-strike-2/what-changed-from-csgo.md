@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-06.webp
 coverAlt: "Counter-Strike 2 explosion and smoke effect in a match, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 platform: "PC (Windows, Linux)"
 ---
 
@@ -32,7 +33,7 @@ For a returning player, this means the old fixed smoke spots behave differently.
 
 Valve states that **tick rate no longer matters** for moving, shooting or throwing grenades. CS2 uses "sub-tick" updates, meaning the server knows the exact instant movement starts, a shot is fired or a grenade is thrown. The official claim: regardless of tick rate, movement and shooting are equally responsive, and grenades land the same way.
 
-That's the whole official explanation. We won't add performance numbers the page doesn't give.
+That's the whole official explanation. We won't add performance numbers the page doesn't give. For a full breakdown of what this means for the 64 vs 128 tick question, see [CS2 Tick Rate Explained](/guides/counter-strike-2/tick-rate-explained/).
 
 ## 3. Maps were rebuilt in Source 2
 

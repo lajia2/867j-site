@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-04.webp
 coverAlt: "CS2 console commands guide: first-person view firing an AK down a wooden-barrel alley, official screenshot"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-26
+lastmod: 2026-12-26
 platform: "PC (Windows, Linux)"
 ---
 
@@ -91,6 +92,6 @@ Server-control commands like `mp_buytime` and cheat commands like `god` do not a
 Some commands changed between CS:GO and CS2. For example, `sv_grenade_trajectory` was replaced; check the current Valve wiki for the exact names.
 
 **Will a console command get me banned?**
-Built-in commands will not. Third-party cheat software can trigger a VAC ban — avoid it entirely.
+Built-in commands will not. Third-party cheat software can trigger a VAC ban — avoid it entirely. For reaching community servers where practice commands work, see [CS2 Server Browser: How to Find Community Servers](/guides/counter-strike-2/server-browser/).
 
 *Sources: Valve Developer Community wiki, "Counter-Strike 2 / Console commands" (command list and defaults); community tool-site conventions are labelled as such in the text. Verified 22 December 2026; command names and defaults may change with updates — check the wiki if a command fails.*

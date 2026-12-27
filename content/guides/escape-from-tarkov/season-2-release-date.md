@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-00.webp
 coverAlt: "Escape from Tarkov armed PMC in olive gear walking along a sunlit village street, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-26
+lastVerified: 2026-12-27
+lastmod: 2026-12-27
 platform: "PC (Windows)"
 ---
 
@@ -41,21 +42,21 @@ Two day-one restrictions matter more than the patch number:
 - **The seasonal Flea Market starts closed.** Battlestate's 23 December post says players must complete a global task by gathering fuel for Peacekeeper before trading opens, and that participation speed and total fuel affect both unlock timing and final trading conditions. We break that down on [Escape from Tarkov Season 2 Flea Market: Fuel Task](/guides/escape-from-tarkov/season-2-flea-market/).
 - **Extracts are restricted under UN control.** Familiar exits get new conditions, while peacekeeper-controlled and solo-only exits appear. See [Escape from Tarkov Season 2 Extracts: New Exit Rules](/guides/escape-from-tarkov/season-2-extracts/).
 
-{{< figure src="/images/screenshots/eft-shot-09.webp" alt="Escape from Tarkov first-person rifle view across a snowy pine forest toward distant combat, official Steam screenshot" caption="Season 2 is a seasonal PvP reset; persistent PvP and PvE characters are not wiped by the season switch." >}}
+{{< figure src="/images/screenshots/eft-shot-09.webp" alt="First-person view in Escape from Tarkov with a rifle raised toward a snow-covered forest lane, official Steam image" caption="A seasonal PvP reset does not wipe persistent PvP or PvE characters, stashes or Hideout progress." >}}
 
-## Season 2 Battle Pass and progression carryover
+## Launch-day pass and carryover pointers
 
-Battlestate's Season 2 preview states that the **UNTAR Control Battle Pass is free for the entire season**, that players with multiple passes get a switching mechanism, and that the type of documents spawned in a raid depends on the currently active pass. Season 1 rewards, League-rank rewards, Battle Pass unlocks and achievements earned on the seasonal character carry over to persistent PvP and PvE and remain usable in future seasons. The Kord Breach pass is archived rather than deleted; access to it is planned through the Expansion Hub. Treat exact Expansion Hub pricing and availability as unconfirmed until Battlestate publishes them — no official price has been announced.
+The season start also activates the free UNTAR Control reward track; document spawning, the 11 reward pages and the archived Kord Breach pass are broken down separately on [Escape from Tarkov Season 2 Battle Pass: Documents & Rewards](/guides/escape-from-tarkov/season-2-battle-pass/). For timing purposes, the relevant fact is that rewards earned on the outgoing seasonal character survive the reset into persistent profiles, while the seasonal character itself does not.
 
-For the in-raid faction rules that define this season, read [UNTAR Control in Escape from Tarkov: UN Troops and Rules](/guides/escape-from-tarkov/season-2-untar-presence/). For the full game index, see the [Escape from Tarkov guides hub](/games/escape-from-tarkov/).
+For the in-raid faction rules that define this season, read [UNTAR Control in Escape from Tarkov: UN Troops and Rules](/guides/escape-from-tarkov/season-2-untar-presence/). The mandatory seasonal rulebook is on [Escape from Tarkov Season 2 Modifiers: All Six Global Rules](/guides/escape-from-tarkov/season-2-global-modifiers/) and the optional character builder on [Season 2 Perks](/guides/escape-from-tarkov/season-2-personal-modifiers/). For the full game index, see the [Escape from Tarkov guides hub](/games/escape-from-tarkov/).
 
 ## FAQ
 
 **What time does Escape from Tarkov Season 2 start?**
 Patch 1.4.0.0 installation starts 26 December 2026 at 07:00 GMT (02:00 EST / 15:00 UTC+8), with 7–9 hours of downtime that may be extended.
 
-**Is the UNTAR Control Battle Pass free?**
-Yes. Battlestate's Season 2 announcement says the UNTAR Control Battle Pass is free throughout the season.
+**Does the season switch wipe my main character?**
+No. Only the seasonal character progress resets; persistent PvP and PvE profiles, stashes and Hideout progress are unaffected.
 
 **Will my Season 1 seasonal character be wiped?**
 Seasonal character progress was reset when Kord Breach ended on 7 December 2026. Season rewards, League and Battle Pass rewards, and achievements carry over to persistent PvP and PvE; persistent characters, stashes and Hideout progress are unaffected.

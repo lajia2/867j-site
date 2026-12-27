@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-04.webp
 coverAlt: "Where Winds Meet robed character facing a glowing orange lantern gate at night, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, Everstone Studio / NetEase Games)"
-lastVerified: 2026-12-26
+lastVerified: 2026-12-27
+lastmod: 2026-12-27
 platform: "PC (Windows), PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -52,7 +53,7 @@ Without inventing mechanics, four cautious takeaways follow from the confirmed d
 3. **Track the six areas as a campaign, not a repeatable boss loop.** Official wording calls it a six-area campaign and the largest in the game to date.
 4. **Separate launch-day content from the 14 January 2027 wave.** Chen Zixi and Blood and Silk are 25 December content; the Panlong Staff and Into the Green bamboo campaign arrive later, covered in [Where Winds Meet Panlong Staff: 14 January Release](/guides/where-winds-meet/panlong-staff/). Our [Where Winds Meet Jiangnan Expansion: Hangzhou Launch Guide](/guides/where-winds-meet/jiangnan-expansion/) has the full date split.
 
-For other Jiangnan launch features such as *Memories of Jiangnan* and *Game of Fates*, see that same expansion overview. The game index is on the [Where Winds Meet guides hub](/games/where-winds-meet/).
+For other Jiangnan launch features such as *Memories of Jiangnan*, see that same expansion overview; the 23-identity mode is detailed on [Where Winds Meet Game of Fates: 23 Identities & Rules](/guides/where-winds-meet/game-of-fates/), and the Chen Manor questline that leads to the boss is described on [Where Winds Meet Jiangnan Unlock: Level 32 & Prologue](/guides/where-winds-meet/jiangnan-unlock-requirements/). The game index is on the [Where Winds Meet guides hub](/games/where-winds-meet/).
 
 ## FAQ
 

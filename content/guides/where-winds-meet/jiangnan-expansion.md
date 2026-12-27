@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-00.webp
 coverAlt: "Where Winds Meet character standing on a small boat on a misty lake with boats and pavilions, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, Everstone Studio / NetEase Games)"
-lastVerified: 2026-12-26
+lastVerified: 2026-12-27
+lastmod: 2026-12-27
 platform: "PC (Windows), PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -64,7 +65,7 @@ Xbox Wire and the official Dev Letter both date these to **14 January 2027**, so
 
 {{< figure src="/images/screenshots/wwm-shot-05.webp" alt="Where Winds Meet back view of a robed character overlooking misty green mountains and a village, official Steam screenshot" caption="Jiangnan is planned as three sub-regions; Hangzhou opens first, with Gusu and Jinling to follow in later updates." >}}
 
-Official roadmap posts name **Gusu** and **Jinling** as the remaining planned Jiangnan sub-regions without release dates. For the full game index, see the [Where Winds Meet guides hub](/games/where-winds-meet/).
+Official roadmap posts name **Gusu** and **Jinling** as the remaining planned Jiangnan sub-regions without release dates. If Hangzhou is not unlocking, check the level and quest gates on [Where Winds Meet Jiangnan Unlock: Level 32 & Prologue](/guides/where-winds-meet/jiangnan-unlock-requirements/); for the 23-identity deduction mode launched with this update, see [Where Winds Meet Game of Fates: 23 Identities & Rules](/guides/where-winds-meet/game-of-fates/). For the full game index, see the [Where Winds Meet guides hub](/games/where-winds-meet/).
 
 ## FAQ
 

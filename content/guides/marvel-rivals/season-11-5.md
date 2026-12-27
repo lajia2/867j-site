@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-10.webp
 coverAlt: "Marvel Rivals in-match scene with Reality Stone visual effect, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-25
-lastmod: 2026-12-25
+lastVerified: 2026-12-27
+lastmod: 2026-12-27
 platform: "PC (Windows)"
 ---
 
@@ -45,6 +45,7 @@ Rather than a patch-number dump: Season 11.5 continues the earlier season's appr
 
 ## Where to go deeper
 
+- Exact patch numbers: [Marvel Rivals Season 11.5 Patch Notes: Every Official Change](/guides/marvel-rivals/season-11-5-patch-notes/)
 - New hero: [Marvel Rivals Dracula](/guides/marvel-rivals/dracula-abilities/)
 - Ladder and rewards: [Marvel Rivals ranks explained](/guides/marvel-rivals/ranks-explained/)
 - Pass and cosmetics: [Battle pass explained](/guides/marvel-rivals/battle-pass-explained/)

@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-05.webp
 coverAlt: "Escape from Tarkov in-game trader and market menu with item lists, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-26
+lastVerified: 2026-12-27
+lastmod: 2026-12-27
 platform: "PC (Windows)"
 ---
 
@@ -51,7 +52,7 @@ These are operational consequences of the official rules, not hidden mechanics:
 
 ## How this fits the rest of Season 2
 
-The fuel task is one of several season-wide rules. UNTAR peacekeeping squads change who is hostile in a raid, covered in [UNTAR Control in Escape from Tarkov: UN Troops and Rules](/guides/escape-from-tarkov/season-2-untar-presence/), and exit access is restricted under the same UN presence, explained in [Escape from Tarkov Season 2 Extracts: New Exit Rules](/guides/escape-from-tarkov/season-2-extracts/). All three systems are seasonal; persistent PvP and PvE characters keep their own Flea Market and stash progression. See the [Escape from Tarkov guides hub](/games/escape-from-tarkov/) for the full cluster.
+The fuel task is one of several season-wide rules. UNTAR peacekeeping squads change who is hostile in a raid, covered in [UNTAR Control in Escape from Tarkov: UN Troops and Rules](/guides/escape-from-tarkov/season-2-untar-presence/), and exit access is restricted under the same UN presence, explained in [Escape from Tarkov Season 2 Extracts: New Exit Rules](/guides/escape-from-tarkov/season-2-extracts/). All three systems are seasonal; persistent PvP and PvE characters keep their own Flea Market and stash progression. The Peace Market modifier is one of the six mandatory rules listed on [Escape from Tarkov Season 2 Modifiers: All Six Global Rules](/guides/escape-from-tarkov/season-2-global-modifiers/); Peacekeeper's Insurance is singled out among the optional picks on [Season 2 Perks](/guides/escape-from-tarkov/season-2-personal-modifiers/), and the euro-only pass rewards are covered on [Season 2 Battle Pass](/guides/escape-from-tarkov/season-2-battle-pass/). See the [Escape from Tarkov guides hub](/games/escape-from-tarkov/) for the full cluster.
 
 ## FAQ
 

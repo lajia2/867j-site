@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-02.webp
 coverAlt: "Marvel Rivals Rivals Day 2026 neon event billboard in a city street, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-27
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC, PlayStation 5, Xbox Series X|S"
 ---
 
@@ -50,6 +51,8 @@ No server downtime. New store items: Captain America – Avengers: Doomsday and 
 ## Wave 3 — Version 20261224 (24 December)
 
 No server downtime. Three new chromas and ultimate VFX arrived for Iron Man – New Arctic Armor, Emma Frost – Frostbite Femme and Invisible Woman – Manhattan Mirage. The **Storm – Sacred Skies Bundle** returned with a quality upgrade (24 December – 15 January 2027 02:00); existing owners automatically receive the new Ultimate VFX, and existing MVP/Nameplate owners receive those upgrades free. **Pop & Win** ran 24 December – 22 January 2027 02:00. The **Winter Gift** event (24–31 December 09:00) allowed one Times Square tree interaction per day, up to three times, for random Units plus the free Cool-Headed emote on the first gift. Notable fixes included Dracula's Crimson Vortex shield tracking and wall-revive edge case, Nightcrawler's Phasing Finale spawn-room teleport, Cloak & Dagger's close-range Oblivion Shroud casts, Daredevil's Radar Sense brightness reset, the 18v18 Tab scoreboard for backfill players, and a PS5 Past Lives replay freeze.
+
+For the full daily-open rules and reward separation of the 24–31 December holiday event, see the dedicated [Marvel Rivals Winter Gift Event](/guides/marvel-rivals/winter-gift-event/) guide.
 
 ## FAQ
 

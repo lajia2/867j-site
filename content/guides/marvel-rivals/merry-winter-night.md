@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-01.webp
 coverAlt: "Marvel Rivals Merry Winter Night guide: Dracula in a red and black cape inside a red-lit hall, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-25
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC (Windows), PlayStation, Xbox"
 ---
 
@@ -54,6 +55,8 @@ Season 11.5 has several overlapping limited-time tracks. Keeping them separate a
 - **Ranked reward:** reaching Gold in Season 11.5 competitive earns the Dracula "Immortal Scourge" costume. That is a ranked track, not an event task; see [Marvel Rivals Ranks in Order](/guides/marvel-rivals/ranks-explained/).
 
 For the full Season 11.5 timeline, start with the [Season 11.5 overview](/guides/marvel-rivals/season-11-5/) or the [Marvel Rivals hub](/games/marvel-rivals/).
+
+The separate **Winter Gift** event (24–31 December 2026) offers three daily Times Square tree opens for random Units and the free Cool-Headed emote; see [Marvel Rivals Winter Gift Event](/guides/marvel-rivals/winter-gift-event/).
 
 ## FAQ
 

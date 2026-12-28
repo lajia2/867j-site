@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-03.webp
 coverAlt: "Where Winds Meet cloaked figure on a rainy dock facing Song-style buildings and a boat, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2026-12-27
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC, PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -59,6 +60,8 @@ The practical takeaway: **Game of Fates** and three launch events need only Leve
 ## What is actually live on 25 December
 
 Hangzhou is the **only** Jiangnan sub-region available at launch; Gusu, Jinling and the standalone Weiyang City map are planned for later in 2027. The Blood and Silk campaign, Chen Zixi, Game of Fates and the Memories of Jiangnan prologue launched on 25 December, while the Panlong Staff and Into the Green campaign are dated **14 January 2027**. For the full expansion scope, see [Where Winds Meet Jiangnan Expansion](/guides/where-winds-meet/jiangnan-expansion/); for the deduction mode's rules, see [Game of Fates](/guides/where-winds-meet/game-of-fates/); for the delayed weapon, see [Where Winds Meet Panlong Staff](/guides/where-winds-meet/panlong-staff/). Full guide index: [Where Winds Meet guides](/games/where-winds-meet/).
+
+If you are in Jiangnan and hit a post-update issue such as Whispering Lounge room creation or tattoo display, see [Where Winds Meet 2.5.2 Fixes & Known Issues](/guides/where-winds-meet/version-2-5-2-fixes/).
 
 ## FAQ
 

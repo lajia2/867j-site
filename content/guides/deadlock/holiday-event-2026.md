@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-04.webp
 coverAlt: "Deadlock city street scene from the game's Manhattan-inspired map, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC (Windows)"
 ---
 
@@ -41,6 +42,8 @@ This is the part worth reading twice. Valve's announcement says Santa's gifts "o
 - **Before 12 January 2027:** finish the event window — progress stops when the event ends.
 
 If you are new to the game, note that Deadlock is still in early development and invite access can matter; our [getting an invite guide](/guides/deadlock/getting-an-invite/) covers that, and [what we know about Deadlock](/guides/deadlock/what-we-know/) explains the game's current state. This page is also listed in our [events index](/events/). For the wider list of guides, see the [Deadlock hub](/games/deadlock/).
+
+The Broker's holiday return is a separate in-match shop mechanic with 67 festive items and timed Tier 1–4 restocks; see [Deadlock Broker Holiday Items](/guides/deadlock/broker-holiday-items/).
 
 ## FAQ
 

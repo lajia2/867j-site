@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-09.webp
 coverAlt: "Escape from Tarkov first-person rifle view across a snowy pine forest toward a distant figure, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-27
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC (Windows)"
 ---
 
@@ -67,6 +68,7 @@ Because the Expansion Hub price is still unspecified, avoid budgeting for a spec
 - Optional seasonal character builder: [Season 2 Perks](/guides/escape-from-tarkov/season-2-personal-modifiers/)
 - Shared fuel task and euro-only trading: [Season 2 Flea Market](/guides/escape-from-tarkov/season-2-flea-market/)
 - Launch maintenance and Arena 0.7.0: [Season 2 Release Date](/guides/escape-from-tarkov/season-2-release-date/)
+- Winter holiday watch-time rewards (separate from Battle Pass documents): [Escape from Tarkov Winter Twitch Drops](/guides/escape-from-tarkov/winter-twitch-drops/)
 - Full index: [Escape from Tarkov guides](/games/escape-from-tarkov/)
 
 ## FAQ

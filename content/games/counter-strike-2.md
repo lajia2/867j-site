@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-01.webp
 coverAlt: "Counter-Strike 2 official screenshot showing CT and T side operators"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-26
-lastmod: 2026-12-26
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows, Linux)"
 ---
 
@@ -51,6 +51,7 @@ platform: "PC (Windows, Linux)"
 - [CS2 Console Commands](/guides/counter-strike-2/console-commands/) — how to enable the console and which practice commands are safe to use.
 - [CS2 Tick Rate Explained](/guides/counter-strike-2/tick-rate-explained/) — Valve's official sub-tick statement and what 64 vs 128 tick no longer means.
 - [CS2 Server Browser](/guides/counter-strike-2/server-browser/) — the July 2025 Steam Overlay change, matchmaking vs community servers, and why we don't publish fake location tables.
+- [Is CS2 on PS5, Xbox, or Mac? Official Platforms](/guides/counter-strike-2/ps5-xbox-mac-platforms/) — Valve's Windows and Linux-only listing, official minimum specs, Deck rating and why CS:GO console editions confuse searches.
 
 ## How we cover this game
 

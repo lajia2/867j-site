@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-04.webp
 coverAlt: "Marvel Rivals neon-lit festival street with costumed heroes and glowing vehicles, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows), PlayStation, Xbox"
 ---
 
@@ -55,7 +55,7 @@ It is easy to mix up the Winter Gift with the other time-limited items that ship
 | **Pop & Win** | 24 Dec 09:00 – 22 Jan 2027, 02:00 | Discount/gacha lineup featuring Iron Man's New Arctic Armor, Emma Frost's Frostbite Femme and Invisible Woman's Manhattan Mirage |
 | **New Store Chromas** | From 24 Dec 09:00 | Chromas and Ultimate Ability VFX for Iron Man, Emma Frost and Invisible Woman |
 
-For owners of the original Storm – Sacred Skies items, the patch confirms automatic free upgrades: owners of the costume get the new Ultimate Ability VFX free, and owners of the original bundle's MVP and Nameplate get the new MVP and Dynamic Nameplate free. Buyers during the return get all three additions at no extra cost with the bundle price unchanged. That is a separate purchase decision from the free Winter Gift.
+For owners of the original Storm – Sacred Skies items, the patch confirms automatic free upgrades: owners of the costume get the new Ultimate Ability VFX free, and owners of the original bundle's MVP and Nameplate get the new MVP and Dynamic Nameplate free. Buyers during the return get all three additions at no extra cost with the bundle price unchanged. That is a separate purchase decision from the free Winter Gift; the full eligibility matrix and 15 January cutoff are covered on the [Storm - Sacred Skies Bundle Return](/guides/marvel-rivals/storm-sacred-skies-bundle/) page.
 
 ## How it differs from other Marvel Rivals winter rewards
 

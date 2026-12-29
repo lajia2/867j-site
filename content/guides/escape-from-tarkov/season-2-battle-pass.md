@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-09.webp
 coverAlt: "Escape from Tarkov first-person rifle view across a snowy pine forest toward a distant figure, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows)"
 ---
 
@@ -69,6 +69,8 @@ Because the Expansion Hub price is still unspecified, avoid budgeting for a spec
 - Shared fuel task and euro-only trading: [Season 2 Flea Market](/guides/escape-from-tarkov/season-2-flea-market/)
 - Launch maintenance and Arena 0.7.0: [Season 2 Release Date](/guides/escape-from-tarkov/season-2-release-date/)
 - Winter holiday watch-time rewards (separate from Battle Pass documents): [Escape from Tarkov Winter Twitch Drops](/guides/escape-from-tarkov/winter-twitch-drops/)
+- Instanced pickup rules, daily caps and Classified Documents: [Escape from Tarkov Season 2 Document Locations](/guides/escape-from-tarkov/season-2-document-locations/)
+- New all-mode bunker and boss unlock: [Escape from Tarkov End of the Line: Unlock & Povodyr](/guides/escape-from-tarkov/end-of-the-line/)
 - Full index: [Escape from Tarkov guides](/games/escape-from-tarkov/)
 
 ## FAQ

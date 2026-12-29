@@ -11,7 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-16.webp
 coverAlt: "Escape from Tarkov close-up of a bearded PMC in olive armor holding an assault rifle, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-26
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows)"
 ---
 
@@ -52,7 +53,7 @@ These are planning implications of the official wording, not added mechanics:
 3. **Watch your effect on UN order before heading to a peacekeeper exit.** Peacekeeper-controlled extracts are usable only while UN troops do not consider you hostile in that raid, as detailed in [Escape from Tarkov Season 2 Extracts: New Exit Rules](/guides/escape-from-tarkov/season-2-extracts/).
 4. **Factor in the closed seasonal market.** Until the Peacekeeper fuel global task unlocks trading, UN-guarded loot and safe extraction matter even more; see [Escape from Tarkov Season 2 Flea Market: Fuel Task](/guides/escape-from-tarkov/season-2-flea-market/).
 
-Season 2 installs with patch 1.4.0.0 on 26 December 2026 at 07:00 GMT, with 7–9 hours of maintenance. The launch schedule and Battle Pass carryover rules are on [Escape from Tarkov Season 2 Release Date: 1.4.0.0 Start](/guides/escape-from-tarkov/season-2-release-date/), and the full game index is on the [Escape from Tarkov guides hub](/games/escape-from-tarkov/).
+Season 2 installs with patch 1.4.0.0 on 26 December 2026 at 07:00 GMT, with 7–9 hours of maintenance. The launch schedule and Battle Pass carryover rules are on [Escape from Tarkov Season 2 Release Date: 1.4.0.0 Start](/guides/escape-from-tarkov/season-2-release-date/), the new all-mode bunker and Povodyr boss are covered on [Escape from Tarkov End of the Line: Unlock & Povodyr](/guides/escape-from-tarkov/end-of-the-line/), and the full game index is on the [Escape from Tarkov guides hub](/games/escape-from-tarkov/).
 
 ## FAQ
 

@@ -10,7 +10,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-00.webp
 coverAlt: "Counter-Strike 2 counter-terrorist agents standing together, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows, Linux); Remote Play on Phone"
 ---
 
@@ -50,7 +51,7 @@ Because the PC does the rendering, you still need to meet the same [official sys
 4. Select **Counter-Strike 2** from the remote library. If the PC has a controller paired, use it; otherwise expect a touch overlay rather than a purpose-built mobile HUD.
 5. For a larger screen, the same Steam feature list also covers **Remote Play on Tablet** and **Remote Play on TV**.
 
-If your PC is a handheld rather than a desktop, [CS2 on Steam Deck](/guides/counter-strike-2/steam-deck/) covers Valve's own hardware rating and settings. For the game itself, start with [CS2 for Beginners](/guides/counter-strike-2/first-steps/) and the [Counter-Strike 2 hub](/games/counter-strike-2/).
+If your PC is a handheld rather than a desktop, [CS2 on Steam Deck](/guides/counter-strike-2/steam-deck/) covers Valve's own hardware rating and settings. For the full list of supported and unsupported systems, see [Is CS2 on PS5, Xbox, or Mac? Official Platforms](/guides/counter-strike-2/ps5-xbox-mac-platforms/). For the game itself, start with [CS2 for Beginners](/guides/counter-strike-2/first-steps/) and the [Counter-Strike 2 hub](/games/counter-strike-2/).
 
 {{< figure src="/images/screenshots/cs-shot-03.webp" alt="Counter-Strike 2 first-person view with rifle and ADS sight, official Steam screenshot" caption="CS2's aiming model is built for mouse and keyboard; no official touch control layout is published." >}}
 

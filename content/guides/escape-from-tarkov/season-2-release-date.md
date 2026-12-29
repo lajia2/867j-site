@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-00.webp
 coverAlt: "Escape from Tarkov armed PMC in olive gear walking along a sunlit village street, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows)"
 ---
 
@@ -50,7 +50,7 @@ The season start also activates the free UNTAR Control reward track; document sp
 
 For the in-raid faction rules that define this season, read [UNTAR Control in Escape from Tarkov: UN Troops and Rules](/guides/escape-from-tarkov/season-2-untar-presence/). The mandatory seasonal rulebook is on [Escape from Tarkov Season 2 Modifiers: All Six Global Rules](/guides/escape-from-tarkov/season-2-global-modifiers/) and the optional character builder on [Season 2 Perks](/guides/escape-from-tarkov/season-2-personal-modifiers/). For the full game index, see the [Escape from Tarkov guides hub](/games/escape-from-tarkov/).
 
-Alongside the season launch, Battlestate's **Winter Twitch Drops** campaign runs 27 December – 5 January with watch-time containers and a seasonal-character questline; see [Escape from Tarkov Winter Twitch Drops](/guides/escape-from-tarkov/winter-twitch-drops/).
+Alongside the season launch, Battlestate's **Winter Twitch Drops** campaign runs 27 December – 5 January with watch-time containers and a seasonal-character questline; see [Escape from Tarkov Winter Twitch Drops](/guides/escape-from-tarkov/winter-twitch-drops/). For the instanced document rules that gate Battle Pass rewards, see [Escape from Tarkov Season 2 Document Locations](/guides/escape-from-tarkov/season-2-document-locations/), and for the all-mode bunker added by 1.4.0.0 see [Escape from Tarkov End of the Line: Unlock & Povodyr](/guides/escape-from-tarkov/end-of-the-line/).
 
 ## FAQ
 

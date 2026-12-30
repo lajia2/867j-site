@@ -6,7 +6,7 @@ draft: false
 categories: ["Resources"]
 ---
 
-**Last updated:** December 24, 2026
+**Last updated:** December 30, 2026
 
 867J explains games across genres — how they work, how to start, and what changed in the latest update or event — without presenting guesses as official fact. This page covers who writes our guides, which sources we rely on, and how we correct mistakes.
 
@@ -42,6 +42,10 @@ Games change with every patch, season and release window. Every guide shows a **
 ## Corrections
 
 Found an outdated patch detail or a mechanic explained wrongly? Email [contact@867j.com](mailto:contact@867j.com) with the page URL and the specific claim. We re-check the official source, then update the page and log. See [Contact](/resources/contact/) for what to include.
+
+## How We Use Research and Writing Tools
+
+Drafts and source checks may be prepared with the help of research and writing tools, then reviewed by the 867J Editorial Team against the official sources and community references cited in each guide before publication. Tools do not decide our conclusions, and no page goes live without a factual and readability check. When a guide is revised for a new game version, we state what changed rather than refreshing the date alone.
 
 ## Advertising Independence
 

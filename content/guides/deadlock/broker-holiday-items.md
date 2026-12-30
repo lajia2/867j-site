@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-03.webp
 coverAlt: "Deadlock grand blue-lit hall with a tall glowing blue light column, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows)"
 ---
 
@@ -73,5 +73,7 @@ Four separate Broker-specific item slots, plus one temporary extra active item s
 
 **When does the Broker leave?**
 Valve says he brought the items "for a few days" and expects to be shut down around Christmas, with a possible weekend encore. No exact end time is published.
+
+For the separate Street Brawl balance changes, see [Deadlock Street Brawl: December 19 Hotfix](/guides/deadlock/street-brawl-hotfix/).
 
 *Sources: Valve "The Broker Arrives for the Holidays..." Steam announcement (22 December 2026) and "Holiday Greetings from NYC" (10 December 2026). Verified 28 December 2026; the in-game booth and item tooltips are authoritative for individual item effects.*

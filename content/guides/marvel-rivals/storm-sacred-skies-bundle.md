@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-08.webp
 coverAlt: "A costumed Marvel Rivals heroine in purple and gold raising a glowing hand against an orange sky, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-29
-lastmod: 2026-12-29
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows), PlayStation, Xbox"
 ---
 
@@ -81,5 +81,7 @@ No. NetEase states the bundle price remains unchanged and that new purchasers re
 
 **Is Chroma: Afterglow included?**
 Yes, it is listed as a new Chroma added with the returning Sacred Skies quality upgrade.
+
+The 24 December patch also included [Pop and Win](/guides/marvel-rivals/pop-and-win/), a separate chance-based discount offer rather than a fixed-price bundle return.
 
 *Source: NetEase "Marvel Rivals Version 20261224 Patch Notes" (24 December 2026, 09:00:00 UTC), "Limited-Time Return: Storm - Sacred Skies Bundle". Verified 29 December 2026; the in-game store listing is authoritative for regional pricing and exact item bundles.*

@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-00.webp
 coverAlt: "Escape from Tarkov armed PMC in olive gear walking along a sunlit village street, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-29
-lastmod: 2026-12-29
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows)"
 ---
 
@@ -65,5 +65,7 @@ Seasonal character progress was reset when Kord Breach ended on 7 December 2026.
 
 **When is TarkovTV LIVE about Season 2?**
 26 December 2026 at 14:00 GMT / 09:00 EST, per the official @tarkov announcement.
+
+For the Arena-side progression rules, see our [Escape from Tarkov Arena Season 2 sync guide](/guides/escape-from-tarkov/arena-season-2-sync/), which lists what transfers to PvP Season and what does not.
 
 *Sources: official @tarkov and @tarkovarena posts reproduced verbatim on the Escape from Tarkov official-news archive (25 December 2026 maintenance notices, 23 December Flea Market post, 18 December extracts post, 17 December UNTAR post, 18 December sale post, 11 December Winter Twitch Rewards post), plus Battlestate's Season 2 pass preview. Verified 26 December 2026; the in-game patch notes on launch day remain the final authority for numbers.*

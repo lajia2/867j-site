@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-06.webp
 coverAlt: "Where Winds Meet two martial artists fighting with swords in a bamboo forest, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows), PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -66,5 +66,7 @@ The December 25 text does not add new combat numbers. The 11 December fixes repu
 
 **Where can I check the 2.5.2 overview images?**
 NetEase's "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25" Steam announcement carries the three overview image cards; this guide covers the text patch notes.
+
+For the weekly Jade Fish and Treasure Bead reward cycle introduced in 2.5.2, see [Where Winds Meet Treasure Basin](/guides/where-winds-meet/treasure-basin/).
 
 *Sources: NetEase "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25" and "Version 2.5 Optimization and Fixes Announcement (December 25)" via Steam news (25 December 2026). Verified 28 December 2026; the in-game patch notes and event panel are authoritative for any unlisted rewards or exact reset times.*

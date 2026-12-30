@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-02.webp
 coverAlt: "Marvel Rivals Rivals Day 2026 neon event billboard in a city street, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-29
-lastmod: 2026-12-29
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC, PlayStation 5, Xbox Series X|S"
 ---
 
@@ -64,5 +64,7 @@ Only 20261211, with an estimated 2 hours from 09:00 UTC. Versions 20261217 and 2
 
 **Where are the exact hero balance numbers?**
 In the official 20261211 Balance Post; the key adjustments are tabulated above and verified 27 December 2026.
+
+For the 24 December limited-time discount event in the same patch, see [Marvel Rivals Pop and Win](/guides/marvel-rivals/pop-and-win/).
 
 *Sources: official Marvel Rivals patch notes 20261211, 20261217 and 20261224, plus the 20261211 Balance Post at marvelrivals.com. Verified 27 December 2026; in-game text is authoritative for any later hotfix.*

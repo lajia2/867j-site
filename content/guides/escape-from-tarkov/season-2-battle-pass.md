@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-09.webp
 coverAlt: "Escape from Tarkov first-person rifle view across a snowy pine forest toward a distant figure, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-29
-lastmod: 2026-12-29
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows)"
 ---
 
@@ -83,5 +83,7 @@ Patch 1.4.0.0 lists 11 pages, covering tactical clothing, Hideout customizations
 
 **Can other players take my documents?**
 No. Documentation found on locations or dead bots is instanced per player and cannot be picked up or looted from your body by others.
+
+If you also play EFT: Arena, our [Arena Season 2 PvP sync guide](/guides/escape-from-tarkov/arena-season-2-sync/) explains which Arena progression feeds into your Seasonal character.
 
 *Sources: Battlestate Games patch 1.4.0.0 notes (26 December 2026) via the Official Escape from Tarkov Wiki changelog, plus official @tarkov posts of 1 December and 25 December 2026. Verified 27 December 2026; in-game text is authoritative.*

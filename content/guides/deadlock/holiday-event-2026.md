@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-04.webp
 coverAlt: "Deadlock city street scene from the game's Manhattan-inspired map, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows)"
 ---
 
@@ -58,5 +58,7 @@ No. You earn progress by winning matches during the event window.
 
 **What happens if I am on the naughty list?**
 Valve says naughty accounts "might find nothing but coal." The precise criteria are not officially published.
+
+Valve's separate December balance pass is documented in [Deadlock Street Brawl: December 19 Hotfix](/guides/deadlock/street-brawl-hotfix/).
 
 *Sources: Valve's "Holiday Greetings from NYC" Steam announcement (10 December 2026) and the in-game event panel. Point thresholds and naughty-list criteria are community-documented — verify in the current client. Verified 18 December 2026.*

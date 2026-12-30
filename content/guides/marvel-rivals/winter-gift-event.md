@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-04.webp
 coverAlt: "Marvel Rivals neon-lit festival street with costumed heroes and glowing vehicles, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-29
-lastmod: 2026-12-29
+lastVerified: 2026-12-30
+lastmod: 2026-12-30
 platform: "PC (Windows), PlayStation, Xbox"
 ---
 
@@ -81,5 +81,7 @@ In **Times Square**, as stated in the version 20261224 official patch notes.
 
 **Does the Winter Gift event cost anything?**
 No. It is a free limited-time event; the Storm – Sacred Skies Bundle and Pop & Win are separate paid offers in the same patch.
+
+The same 24 December patch also launched [Pop and Win](/guides/marvel-rivals/pop-and-win/), a separate chance-based discounted costume event running through 22 January 2027.
 
 *Sources: NetEase "Marvel Rivals Version 20261224 Patch Notes" (24 December 2026, 09:00:00 UTC). Verified 28 December 2026; the in-game event timer is authoritative for the daily reset.*

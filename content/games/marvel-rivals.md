@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-01.webp
 coverAlt: "Dracula character art from Marvel Rivals Season 11.5, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-31
-lastmod: 2026-12-31
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC (Windows)"
 ---
 
@@ -62,3 +62,5 @@ Marvel Rivals changes every season. Hero balance and "best" picks move constantl
 We use official storefront screenshots, checked one by one and matched to the point in the text.
 
 **A note on scale:** third-party Steam trackers reported roughly 40,000–60,000 concurrent players around December 2026, well below the game's 2025 peak. Those are third-party counts, not official figures, and they change daily — we mention them for context, not as a reason to play or skip.
+
+**Related (1 January 2027):** [How to Claim the Marvel Rivals New Year 2027 Title](/guides/marvel-rivals/mr-new-years-title/) · [Marvel Rivals Shader Cache Fix](/guides/marvel-rivals/shader-cache-fix/)

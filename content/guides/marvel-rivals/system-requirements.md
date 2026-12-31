@@ -11,8 +11,9 @@ author: "867J"
 cover: /images/screenshots/mr-shot-07.webp
 coverAlt: "Marvel Rivals system requirements guide: Thanos with the Infinity Gauntlet, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-22
+lastVerified: 2027-01-01
 platform: "PC (Windows)"
+lastmod: 2027-01-01
 ---
 
 Marvel Rivals system requirements are published by NetEase on the game's Steam store page (app 2767030), in two tiers: Minimum and Recommended. This page reproduces both official lists exactly — CPU, memory, GPU, DirectX and storage — and adds the practical caveats NetEase attaches. It is a Windows-only game: there is no native Linux build. If you are checking whether your machine can run it, compare your hardware against the tables below; we do not add third-party frame-rate estimates.
@@ -94,3 +95,5 @@ A GeForce GTX 1060, AMD RX 580 or Intel Arc A380. The Recommended tier asks for 
 No native Linux specification is published; the official requirements are Windows only.
 
 *Sources: Marvel Rivals Steam store page (app 2767030), "System Requirements" section, NetEase Games. Verified 22 December 2026; requirements may change with updates — recheck the store page before quoting a number.*
+
+**Related (1 January 2027):** [Marvel Rivals Shader Cache Fix](/guides/marvel-rivals/shader-cache-fix/)

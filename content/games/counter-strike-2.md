@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-01.webp
 coverAlt: "Counter-Strike 2 official screenshot showing CT and T side operators"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-31
-lastmod: 2026-12-31
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC (Windows, Linux)"
 ---
 
@@ -62,3 +62,5 @@ CS2 has one of the deepest competitive scenes in gaming, and a huge ecosystem of
 **On player counts:** third-party trackers reported around one million concurrent players on Steam in December 2026, making it the platform's most-played game. That's a third-party figure, not an official Valve number, and it moves daily.
 
 Official details come from Valve's store page and update notes; screenshots are official storefront captures, checked individually.
+
+**Related (1 January 2027):** [Counter-Strike 2: How to Watch a Demo With Voice Chat](/guides/counter-strike-2/watch-demo-voice/)

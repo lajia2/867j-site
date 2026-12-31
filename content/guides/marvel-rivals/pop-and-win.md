@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-00.webp
 coverAlt: "Red-suited Marvel Rivals character framed by a swirling red energy ribbon in a dark interior, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-30
-lastmod: 2026-12-30
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2"
 ---
 
@@ -82,3 +82,5 @@ No. The patch notes say only "a chance to score these three costumes at sub-zero
 No. Winter Gift is a separate Times Square tree event running December 24–31, 2026, with random Units and a free Cool-Headed emote on the first gift.
 
 *Source: NetEase, "Marvel Rivals Version 20261224 Patch Notes" (24 December 2026, 08:41 UTC), Pop & Win, New In Store, Winter Gift and Limited-Time Return sections. Verified 30 December 2026; the in-game event panel is authoritative for current offers and prices.*
+
+**Related (1 January 2027):** [How to Claim the Marvel Rivals New Year 2027 Title](/guides/marvel-rivals/mr-new-years-title/)

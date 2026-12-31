@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-01.webp
 coverAlt: "Marvel Rivals Merry Winter Night guide: Dracula in a red and black cape inside a red-lit hall, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC (Windows), PlayStation, Xbox"
 ---
 
@@ -73,3 +73,5 @@ No. Jeff's Winter Splash Festival is a separate returning event running 17 Decem
 The official notice lists them as additional Merry Winter Night rewards without stating a price; community trackers classify them as paid premium rewards. Check the in-game event screen for their exact terms.
 
 *Sources: NetEase's official 20261211 Marvel Rivals update notice (Merry Winter Night description, dates and rewards, as reproduced on the official Chinese site and Steam news), our Season 11.5 UTC timeline checked 21 December 2026, and community event trackers where explicitly labelled. Verified 25 December 2026; exact task counts and in-game reward terms are set on the live event screen.*
+
+**Related (1 January 2027):** [How to Claim the Marvel Rivals New Year 2027 Title](/guides/marvel-rivals/mr-new-years-title/)

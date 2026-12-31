@@ -11,8 +11,9 @@ author: "867J"
 cover: /images/screenshots/dl-shot-00.webp
 coverAlt: "Deadlock system requirements guide: a cloaked figure in a tall-window hall, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-25
+lastVerified: 2027-01-01
 platform: "PC (Windows)"
+lastmod: 2027-01-01
 ---
 
 **Deadlock system requirements** are not published as numbers yet. Valve's official Steam listing for Deadlock (app 1422450) marks **OS, Processor, Graphics and Sound Card as "TBD"** in the minimum section, and the recommended section contains only one line: *"Requires a 64-bit processor and operating system."* That is the complete official spec as checked on 25 December 2026. This page records exactly what Valve states, what is still missing, and why you should not buy hardware based on a invented "Deadlock minimum spec" chart.
@@ -73,3 +74,5 @@ No. Steam lists Windows only for Deadlock (app 1422450).
 Only with a friend invite from a playtester, per Valve's official Steam description. There is no open beta or public sign-up form listed.
 
 *Source: Valve's official Steam store listing for Deadlock (app 1422450, `store.steampowered.com/api/appdetails`), including pc_requirements, platforms, release date, description and supported languages. Verified 25 December 2026; all hardware fields marked TBD at that check.*
+
+**Related (1 January 2027):** [Deadlock Crashing on Startup? Fix It With These Steps](/guides/deadlock/deadlock-crashing-startup/)

@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-16.webp
 coverAlt: "Escape from Tarkov helmeted PMC in olive tactical gear holding a scoped rifle, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-31
-lastmod: 2026-12-31
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC (Windows)"
 queryEvidence: "'escape from tarkov interchange extraction points', 'escape from tarkov interchange extracts', 'escape from tarkov interchange map extraction points' — Google Web Suggest (suggestqueries.google.com, hl=en), verified 2026-12-31"
 uniqueInfo: "Map-specific Interchange exit list combining Battlestate's official 1.4.0.0 UNTAR extract rules with the community-maintained Escape from Tarkov Wiki named-exit table, explicitly flagging the roubles-vs-euros vehicle fee discrepancy and pointing to the in-game extract panel."
@@ -74,3 +74,5 @@ Yes. The wiki documents firing an RSP-30 handheld green flare or a 26x75mm signa
 Yes. Battlestate's 1.4.0.0 patch lists Interchange among affected locations and states that vehicle extracts now require payment in euros and no longer increase Fence reputation.
 
 *Sources: Battlestate Games official "Update 1.4.0.0 — Season 2: UNTAR Control" (December 2026) for seasonal rules; Escape from Tarkov Wiki (Fandom), "Interchange" extraction table, community-maintained, verified 31 December 2026 for named exits and activation steps. The live in-game extract panel is authoritative.*
+
+**Related (1 January 2027):** [Escape from Tarkov Interchange Keys](/guides/escape-from-tarkov/interchange-keys/)

@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-04.webp
 coverAlt: "CS2 console commands guide: first-person view firing an AK down a wooden-barrel alley, official screenshot"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-31
-lastmod: 2026-12-31
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC (Windows, Linux)"
 ---
 
@@ -97,3 +97,5 @@ Built-in commands will not. Third-party cheat software can trigger a VAC ban —
 *Sources: Valve Developer Community wiki, "Counter-Strike 2 / Console commands" (command list and defaults); community tool-site conventions are labelled as such in the text. Verified 22 December 2026; command names and defaults may change with updates — check the wiki if a command fails.*
 
 **Related:** [Counter-Strike 2 Steam Deck Controls Not Working? Fix](/guides/counter-strike-2/cs2-steam-deck-controls-fix/)
+
+**Related (1 January 2027):** [Counter-Strike 2: How to Watch a Demo With Voice Chat](/guides/counter-strike-2/watch-demo-voice/)

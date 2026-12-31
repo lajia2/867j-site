@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-03.webp
 coverAlt: "Where Winds Meet cloaked figure on a rainy dock facing Song-style buildings and a boat, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2026-12-30
-lastmod: 2026-12-30
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC, PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -77,3 +77,5 @@ Yes. The expansion launched free worldwide on 25 December 2026 across PC, PlaySt
 Once unlocked, the weekly Jade Fish and Treasure Bead cycle is explained in our [Treasure Basin weekly reset guide](/guides/where-winds-meet/treasure-basin/).
 
 *Sources: official Where Winds Meet Version 2.5.2 Update Overview (25 December 2026) and the 25 December English announcement mirror; verified 27 December 2026. Check the in-game quest card for final region-specific requirements.*
+
+**Related (1 January 2027):** [Where Winds Meet Face Codes](/guides/where-winds-meet/face-codes/)

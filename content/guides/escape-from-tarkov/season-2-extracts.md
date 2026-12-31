@@ -11,8 +11,9 @@ author: "867J"
 cover: /images/screenshots/eft-shot-03.webp
 coverAlt: "Escape from Tarkov armed PMC aiming a rifle on a dark city street at night, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 platform: "PC (Windows)"
+lastmod: 2027-01-01
 ---
 
 **Extracts are one of the biggest practical changes in Escape from Tarkov Season 2 (UNTAR Control).** Battlestate Games confirmed on 18 December 2026 that the *total number of exits stays at its usual level*, but familiar extraction points gain new restrictions, and two new exit types appear: **peacekeeper-controlled extracts** and **solo-only extracts**. This page lists the official rules and their raid-planning consequences, without inventing a map-by-map exit table that has not been published.
@@ -74,3 +75,5 @@ No. The official post frames them as part of the UNTAR Control season, with addi
 *Sources: official @tarkov posts dated 18 December 2026 (extract rules) and 17 December 2026 (UNTAR presence), reproduced verbatim on the Escape from Tarkov official-news archive; 25 December 2026 update 1.4.0.0 maintenance notice. Verified 26 December 2026; map-specific exit lists are set on the live in-game map screen.*
 
 **Related:** [Find Escape from Tarkov Interchange Extraction Points](/guides/escape-from-tarkov/eft-interchange-extraction-points/)
+
+**Related (1 January 2027):** [Escape from Tarkov Interchange Keys](/guides/escape-from-tarkov/interchange-keys/)

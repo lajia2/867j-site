@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-04.webp
 coverAlt: "Where Winds Meet robed character viewed from behind facing glowing orange lanterns and a multi-tiered pagoda at night, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2026-12-30
-lastmod: 2026-12-30
+lastVerified: 2027-01-01
+lastmod: 2027-01-01
 platform: "PC, PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -79,3 +79,5 @@ You must accumulate 20,000 Jade Fish in a week before submitting Exchange tasks 
 Deposit them in [Treasure Basin - Treasure Hunt] for random rewards and random progress. Milestones unlock [Lingering Melody] and the full bar awards [Harmonic Core]; claiming the grand prize resets the bar for another round.
 
 *Source: NetEase, "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25" official English announcement (3-page Steam community infographic, Gameplay Updates: Treasure Basin and Monthly Pass Reward Adjustment sections), plus "Version 2.5 Optimization and Fixes Announcement (December 25)". Verified 30 December 2026; in-game [Treasure Basin - Exchange] panel is authoritative for current task lists and costs.*
+
+**Related (1 January 2027):** [Where Winds Meet Face Codes](/guides/where-winds-meet/face-codes/)

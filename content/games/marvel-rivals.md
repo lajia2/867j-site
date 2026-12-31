@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-01.webp
 coverAlt: "Dracula character art from Marvel Rivals Season 11.5, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-30
-lastmod: 2026-12-30
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -52,6 +52,8 @@ This hub is our starting point. We cover the things stat sites skip: how to begi
 - [Marvel Rivals Controller Settings on PC](/guides/marvel-rivals/controller-settings/) — official controller support, save/share configs and ranked input rules.
 - [Marvel Rivals Pop and Win: Winter Discounts & Dates](/guides/marvel-rivals/pop-and-win/) — 24 December to 22 January chance-based discounted costumes, official dates and unpublished odds.
 - [Winter Gift Event: Free Emote & Daily Units](/guides/marvel-rivals/winter-gift-event/) — 24–31 December Times Square tree gifts, random Units and the Cool-Headed emote.- [Merry Winter Night: Free Gorr Skin](/guides/marvel-rivals/merry-winter-night/) — Season 11.5 winter event dates, tasks and reward separation.
+
+- [How to Get Marvel Rivals Achievements vs AI and Bots](/guides/marvel-rivals/mr-achievements-vs-ai/) — which match modes count for Steam achievements, and what the official text says.
 
 ## How we cover this game
 

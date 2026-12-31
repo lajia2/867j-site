@@ -10,7 +10,7 @@ author: "867J"
 cover: /images/screenshots/mr-shot-03.webp
 coverAlt: "Marvel Rivals login reward display with gift boxes, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -64,3 +64,5 @@ Unused tokens are settled under the end-of-season rules; for Luxury owners the s
 No. Pass rewards are cosmetic; heroes are free to use.
 
 *Sources: official Marvel Rivals developer diary "Catching Up with Our 20 Million Rivals" (25 December 2024), Dev Talk Vol.14, and the in-game Battle Pass rules. Verified 18 December 2026; confirm current pricing and token settlement in the client.*
+
+**Related:** [How to Get Marvel Rivals Achievements vs AI and Bots](/guides/marvel-rivals/mr-achievements-vs-ai/)

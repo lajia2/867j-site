@@ -10,7 +10,7 @@ author: "867J"
 cover: /images/screenshots/dl-shot-02.webp
 coverAlt: "Deadlock official screenshot of a large hall with a central structure, Valve"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -68,3 +68,5 @@ They reflect what players have observed in the test build, not official document
 
 **What platforms is it on?**
 Windows PC via Steam. Nothing else is listed officially.
+
+**Related:** [Deadlock Ranked Ready: How to Unlock Ranked Queues](/guides/deadlock/deadlock-ranked-ready/)

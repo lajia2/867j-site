@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-01.webp
 coverAlt: "Deadlock character selection roster, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-25
-lastmod: 2026-12-25
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -65,3 +65,5 @@ Valve lists the release date as "To be announced." No public date has been given
 
 **Which platforms is it on?**
 Windows PC via Steam. The store page lists no Mac or Linux version. For the full official spec status, see [Deadlock System Requirements](/guides/deadlock/system-requirements/).
+
+**Related:** [Deadlock Ranked Ready: How to Unlock Ranked Queues](/guides/deadlock/deadlock-ranked-ready/)

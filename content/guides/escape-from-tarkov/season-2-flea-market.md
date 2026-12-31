@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-05.webp
 coverAlt: "Escape from Tarkov in-game trader and market menu with item lists, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-27
-lastmod: 2026-12-27
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -69,3 +69,5 @@ No. Level-based item restrictions are disabled for the seasonal Flea Market, and
 Yes. Battlestate says the more total fuel gathered, the better the trading conditions will be. Exact tiers have not been published.
 
 *Sources: official @tarkov post dated 23 December 2026 reproduced verbatim on the Escape from Tarkov official-news archive; 25 December 2026 update 1.4.0.0 maintenance notice. Verified 26 December 2026; exact fuel thresholds and condition tiers are set on the live in-game task screen.*
+
+**Related:** [Find Escape from Tarkov Interchange Extraction Points](/guides/escape-from-tarkov/eft-interchange-extraction-points/)

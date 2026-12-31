@@ -10,7 +10,7 @@ author: "867J"
 cover: /images/screenshots/mr-shot-00.webp
 coverAlt: "Marvel Rivals in-match combat scene, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -75,3 +75,5 @@ Yes. Placements count your results across ten matches; a single loss does not en
 No. Ranks and leaderboards are stored per device — see our [crossplay guide](/guides/marvel-rivals/crossplay-explained/).
 
 *Sources: official Marvel Rivals patch notes (Season 2 version 20250411, Season 5, Season 11 / 11.5) and the in-game ranked screen. Verified 18 December 2026; confirm current-season rewards and party limits in the official notes.*
+
+**Related:** [How to Get Marvel Rivals Achievements vs AI and Bots](/guides/marvel-rivals/mr-achievements-vs-ai/)

@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/eft-shot-16.webp
 coverAlt: "Escape from Tarkov close-up of a bearded PMC in olive armor holding an assault rifle, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Escape from Tarkov, Battlestate Games)"
-lastVerified: 2026-12-29
-lastmod: 2026-12-29
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -70,3 +70,5 @@ Yes, but the official post warns to be prepared for the consequences; certain UN
 Battlestate has indicated season-specific UNTAR content moves into regular PvP and PvE after the season ends, though exact timing and scope remain subject to official patch notes.
 
 *Sources: official @tarkov post dated 17 December 2026 reproduced verbatim on the Escape from Tarkov official-news archive; 18 December 2026 extracts post and 23 December 2026 Flea Market post for linked season rules. Verified 26 December 2026; exact hostility triggers and contact mechanics are set on the live server after patch 1.4.0.0.*
+
+**Related:** [Find Escape from Tarkov Interchange Extraction Points](/guides/escape-from-tarkov/eft-interchange-extraction-points/)

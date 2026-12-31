@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-04.webp
 coverAlt: "Deadlock Create Roster screen showing a grid of hero portraits beside a red and blue MINA character illustration, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2026-12-30
-lastmod: 2026-12-30
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC (Windows)"
 ---
 
@@ -82,3 +82,5 @@ Bebop, Doorman, Graves, McGinnis, Mina, Paige, Rat King and Solomon, as detailed
 No. The official hotfix contains only the balance changes listed on this page.
 
 *Source: Valve, Steam community announcement "Street Brawl Hotfix - 12-19-2026" (posted 20 December 2026, 04:47 UTC), full official change list. Verified 30 December 2026; in-game tooltips are authoritative for live values.*
+
+**Related:** [Deadlock Ranked Ready: How to Unlock Ranked Queues](/guides/deadlock/deadlock-ranked-ready/)

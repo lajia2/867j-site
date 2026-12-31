@@ -11,7 +11,7 @@ author: "867J"
 cover: /images/screenshots/cs-shot-08.webp
 coverAlt: "CS2 Steam Deck guide: player moving through a shadowed stone alley, official Counter-Strike 2 screenshot"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-31
 platform: "PC (Windows, Linux)"
 ---
 
@@ -75,3 +75,5 @@ Small in-game text that can be difficult to read on the Deck screen. Valve also 
 We do not publish a number. Valve gives no official figure and third-party estimates vary; use the default graphics configuration as the official baseline.
 
 *Sources: Steam store page for Counter-Strike 2 (app 730), Steam Deck compatibility section and SteamOS + Linux system requirements; Valve's Steam Deck Verified program definitions. Community control tips are labelled as such. Verified 22 December 2026; ratings and notes may change.*
+
+**Related:** [Counter-Strike 2 Steam Deck Controls Not Working? Fix](/guides/counter-strike-2/cs2-steam-deck-controls-fix/)

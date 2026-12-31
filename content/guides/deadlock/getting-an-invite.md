@@ -10,8 +10,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-01.webp
 coverAlt: "Deadlock character selection roster, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC (Windows)"
 ---
 
@@ -69,3 +69,5 @@ Windows PC via Steam. The store page lists no Mac or Linux version. For the full
 **Related:** [Deadlock Ranked Ready: How to Unlock Ranked Queues](/guides/deadlock/deadlock-ranked-ready/)
 
 **Related (1 January 2027):** [Deadlock Crashing on Startup? Fix It With These Steps](/guides/deadlock/deadlock-crashing-startup/)
+
+**Related (2 January 2027):** [Deadlock Ranked Tiers: How to Climb the Rank Ladder](/guides/deadlock/deadlock-ranked-tiers/)

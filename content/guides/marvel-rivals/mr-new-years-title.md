@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-02.webp
 coverAlt: "Marvel Rivals neon city square at night with a large illuminated event screen and crowd, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC, PlayStation, Xbox"
 queryEvidence: "'marvel rivals new years event', 'marvel rivals new years title', 'marvel rivals new years event time', 'marvel rivals new years event rewards' — Google Web Suggest (suggestqueries.google.com, hl=en), verified 2027-01-01"
 uniqueInfo: "Exact EST and UTC claim window for the free New Year 2027 Title from NetEase's Version 20261231 patch notes, separated from the earlier Times Square Ball Drop ceremony and the extended Festive Throwback store window."
@@ -79,3 +79,5 @@ No. The ceremony runs 31 December 2026, 20:00 – 1 January 2027, 01:00 EST; the
 No. The official patch notes describe the title as a reward for entering Times Square during the claim window, with delivery via in-game mail.
 
 *Source: NetEase Games, "Marvel Rivals Version 20261231 Patch Notes" (31 December 2026, 09:00:00 UTC), full official text via Steam community announcements. Verified 1 January 2027; in-game event timers are authoritative if a live hotfix adjusts them.*
+
+**Related (2 January 2027):** [6 Marvel Rivals Arcade Games to Beat for 400 Units](/guides/marvel-rivals/arcade-stamps/)

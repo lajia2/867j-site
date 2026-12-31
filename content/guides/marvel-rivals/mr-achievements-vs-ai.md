@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-08.webp
 coverAlt: "Marvel Rivals hero standing on a rocky battlefield in a promotional scene"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2026-12-31
-lastmod: 2026-12-31
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC (Windows), PlayStation 5, Xbox Series X|S, Nintendo Switch 2"
 queryEvidence: "'marvel rivals achievements vs ai', 'marvel rivals achievements against bots', 'marvel rivals achievements in practice vs ai' — Google Web Suggest (suggestqueries.google.com, hl=en), verified 2026-12-31"
 uniqueInfo: "Direct answer to the Practice vs AI achievement question that separates NetEase/Steam official texts (49 Steam achievements, exact descriptions, no blanket mode-eligibility statement) from dated community testing, and distinguishes achievement progress from mode rewards such as Accessory Points."
@@ -78,3 +78,5 @@ Not reliably. NetEase publishes no blanket mode-eligibility statement; community
 49 achievements, 15 of them rare, according to the official Steam Community achievements page for app 2767030.
 
 *Sources: Steam Community, Marvel Rivals achievements (app 2767030), official achievement names and descriptions; VGSources "Can You Get Marvel Rivals Achievements in Practice vs. AI?", GameRant "How to Unlock All Achievements/Trophies" and Game.edu.kg "Mutant and Proud!" guide, community sources verified 31 December 2026. NetEase's in-game Achievements tab is authoritative for live eligibility.*
+
+**Related (2 January 2027):** [6 Marvel Rivals Arcade Games to Beat for 400 Units](/guides/marvel-rivals/arcade-stamps/)

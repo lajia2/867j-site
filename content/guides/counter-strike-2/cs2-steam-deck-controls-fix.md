@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-05.webp
 coverAlt: "Counter-Strike 2 first-person rifle view in a courtyard with a painted wall advertisement"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-31
-lastmod: 2026-12-31
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC (Windows, Linux), Steam Deck"
 queryEvidence: "'cs2 steam deck controls not working', 'cs2 steam deck controls', 'cs2 steam deck launch options' — Google Web Suggest (suggestqueries.google.com, hl=en), verified 2026-12-31"
 uniqueInfo: "Valve's official Steamworks player configuration steps and Steam Support controller troubleshooting applied specifically to CS2's Playable Deck rating, with a clear split between official steps and community-reported trackpad/gyro tips."
@@ -72,3 +72,5 @@ No. It has a native SteamOS + Linux build, so input problems should be investiga
 Right-click Counter-Strike 2 in the Steam Library and select "Edit Steam Controller Configuration...", or use Manage Game → Controller Configuration in Big Picture Mode.
 
 *Sources: Valve, Steam storefront compatibility notes for app 730; Steamworks Documentation "Getting Started for Players"; Steam Support controller troubleshooting guidance. Verified 31 December 2026; the Steam client's live controller configurator is authoritative for current menu labels.*
+
+**Related (2 January 2027):** [How to Set Counter-Strike 2 Launch Options Correctly](/guides/counter-strike-2/launch-options/)

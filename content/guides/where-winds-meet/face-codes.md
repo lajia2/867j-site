@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-02.webp
 coverAlt: "Where Winds Meet close-up of a dark-haired swordsman holding an ornate long weapon against a dark background, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC, PlayStation, Xbox, Mobile"
 queryEvidence: "'where winds meet codes face', 'where winds meet face codes', 'where winds meet codes face male', 'where winds meet codes redeem' — Google Web Suggest (suggestqueries.google.com, hl=en), verified 2027-01-01"
 uniqueInfo: "Separates face customization ART strings and QR presets from reward redeem codes and Gallery Work IDs, with the exact Import Customization Data path, Water Lady Script boundary, and community-vs-official sourcing explicitly labelled."
@@ -78,3 +78,5 @@ No. Face codes are appearance presets imported in the Face editor; redeem codes 
 No. They transfer appearance data only; any hair, makeup or clothing that appears on your character must already be owned by your account.
 
 *Sources: official Where Winds Meet share page (wherewindsmeetgame.com) and NetEase "Version 2.5 Optimization and Fixes Announcement (December 25)" via Steam; community step-by-step documentation from VGSources (8 October 2026), Game8, GameRant and wherewindsmeetgame.org, all verified 1 January 2027. Community cost and shortcut details are labelled as such; the in-game confirmation screen is authoritative.*
+
+**Related (2 January 2027):** [Where Winds Meet Redeem Codes: How to Claim Rewards](/guides/where-winds-meet/redeem-codes/)

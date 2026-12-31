@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-04.webp
 coverAlt: "Where Winds Meet robed character viewed from behind facing glowing orange lanterns and a multi-tiered pagoda at night, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC, PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -81,3 +81,5 @@ Deposit them in [Treasure Basin - Treasure Hunt] for random rewards and random p
 *Source: NetEase, "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25" official English announcement (3-page Steam community infographic, Gameplay Updates: Treasure Basin and Monthly Pass Reward Adjustment sections), plus "Version 2.5 Optimization and Fixes Announcement (December 25)". Verified 30 December 2026; in-game [Treasure Basin - Exchange] panel is authoritative for current task lists and costs.*
 
 **Related (1 January 2027):** [Where Winds Meet Face Codes](/guides/where-winds-meet/face-codes/)
+
+**Related (2 January 2027):** [Where Winds Meet Redeem Codes: How to Claim Rewards](/guides/where-winds-meet/redeem-codes/)

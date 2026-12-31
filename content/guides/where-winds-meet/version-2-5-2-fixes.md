@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/wwm-shot-06.webp
 coverAlt: "Where Winds Meet two martial artists fighting with swords in a bamboo forest, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Where Winds Meet, NetEase Games)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC (Windows), PlayStation 5, Xbox Series X|S, Mobile"
 ---
 
@@ -72,3 +72,5 @@ For the weekly Jade Fish and Treasure Bead reward cycle introduced in 2.5.2, see
 *Sources: NetEase "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25" and "Version 2.5 Optimization and Fixes Announcement (December 25)" via Steam news (25 December 2026). Verified 28 December 2026; the in-game patch notes and event panel are authoritative for any unlisted rewards or exact reset times.*
 
 **Related (1 January 2027):** [Where Winds Meet Face Codes](/guides/where-winds-meet/face-codes/)
+
+**Related (2 January 2027):** [Where Winds Meet Redeem Codes: How to Claim Rewards](/guides/where-winds-meet/redeem-codes/)

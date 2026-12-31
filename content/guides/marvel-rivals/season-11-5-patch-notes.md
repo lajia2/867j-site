@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/mr-shot-02.webp
 coverAlt: "Marvel Rivals Rivals Day 2026 neon event billboard in a city street, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Marvel Rivals, NetEase Games)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC, PlayStation 5, Xbox Series X|S"
 ---
 
@@ -70,3 +70,5 @@ For the 24 December limited-time discount event in the same patch, see [Marvel R
 *Sources: official Marvel Rivals patch notes 20261211, 20261217 and 20261224, plus the 20261211 Balance Post at marvelrivals.com. Verified 27 December 2026; in-game text is authoritative for any later hotfix.*
 
 **Related (1 January 2027):** [Marvel Rivals Shader Cache Fix](/guides/marvel-rivals/shader-cache-fix/) · [How to Claim the Marvel Rivals New Year 2027 Title](/guides/marvel-rivals/mr-new-years-title/)
+
+**Related (2 January 2027):** [6 Marvel Rivals Arcade Games to Beat for 400 Units](/guides/marvel-rivals/arcade-stamps/)

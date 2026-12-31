@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/dl-shot-03.webp
 coverAlt: "Deadlock blue-lit hall with a central glowing light column, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Deadlock, Valve)"
-lastVerified: 2027-01-01
-lastmod: 2027-01-01
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC (Windows)"
 queryEvidence: "'deadlock ranked ready account', 'deadlock ranked queue restrictions', 'deadlock ranked party size' — Google Web Suggest (suggestqueries.google.com, hl=en), verified 2026-12-31"
 uniqueInfo: "Valve's exact Ranked eligibility numbers (60 Standard wins, 3 heroes, 15 wins per hero), calibration cap and Beta Season 2 rule changes assembled in one eligibility checklist; distinguishes official term 'eligible to queue for Ranked Mode' from community shorthand 'Ranked Ready'."
@@ -86,3 +86,5 @@ No. Valve's announcements say "eligible to queue for Ranked Mode"; "Ranked Ready
 *Sources: Valve, Steam community announcements "Matchmaking Update" (30 July 2026) and "Ranked - Beta Season 2" (5 November 2026), full official texts. Verified 31 December 2026; live in-game Ranked Hub tooltips are authoritative for current values.*
 
 **Related (1 January 2027):** [Deadlock Crashing on Startup? Fix It With These Steps](/guides/deadlock/deadlock-crashing-startup/)
+
+**Related (2 January 2027):** [Deadlock Ranked Tiers: How to Climb the Rank Ladder](/guides/deadlock/deadlock-ranked-tiers/)

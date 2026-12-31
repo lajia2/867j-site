@@ -11,8 +11,8 @@ author: "867J"
 cover: /images/screenshots/cs-shot-01.webp
 coverAlt: "CS2 tick rate guide: Counter-Strike 2 agents aiming rifles in a lined-up team pose, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Counter-Strike 2, Valve)"
-lastVerified: 2026-12-26
-lastmod: 2026-12-26
+lastVerified: 2027-01-02
+lastmod: 2027-01-02
 platform: "PC (Windows, Linux)"
 ---
 
@@ -79,3 +79,5 @@ Not for moving, shooting or throwing, according to Valve's published statement: 
 Valve's sub-tick claim is about server-side action timestamps, not about frame rate, display latency, packet loss or jitter. Check your connection and hardware against the official specs first, and see [CS2 Server Browser: How to Find Community Servers](/guides/counter-strike-2/server-browser/) for the difference between matchmaking servers and community-hosted servers.
 
 *Source: Valve's official Counter-Strike 2 feature page (`counter-strike.net/cs2`, "What you see is what you get" / sub-tick section) and the Steam storefront listing for app 730. Verified 25 December 2026; Valve has not published a matchmaking tick-rate table on those pages.*
+
+**Related (2 January 2027):** [How to Set Counter-Strike 2 Launch Options Correctly](/guides/counter-strike-2/launch-options/)
